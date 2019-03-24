@@ -20,7 +20,7 @@ The library uses Composer for autoloading and dependency management. Here is a l
 To install RiotQuest, simply install it using Composer.
 
 ```bash
-$ composer install supergrecko/riot-quest
+$ composer require supergrecko/riot-quest
 ```
 
 # Examples
