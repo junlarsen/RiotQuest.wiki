@@ -30,3 +30,7 @@ foreach ($collection as $key => $value) {
 // outputs:
 // abc:123def:456
 ?>
+
+# Why?
+
+The reason RiotQuest uses collections over native arrays for data managment is because we can append our own methods to the results. By implementing the mentioned interfaces we can make the object behave almost like an array, and we can add methods to it.
