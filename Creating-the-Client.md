@@ -25,7 +25,7 @@ public Token::__construct(string $key, string $type, string $limits): void
 Here's a table to simplify the explanation of each parameter.
 
 | Parameter | Type | Default | Explanation |
---------------------------------------------
+|-----------|------|---------|-------------|
 | $key | string | null | The API key, you can get one from [Riot](//developer.riotgames.com). They look something like `RGAPI-1234abcd-5678-efgh`.
 | $type | string | null | The type of this API key. Can either be `STANDARD` for a regular API key, or `TOURNAMENT` for a tournament API key.
 | $limits | string | null | The limits for this API key, in a `requests:interval` format. If you have 20 requests every 60 seconds you'll insert `20:60`.
