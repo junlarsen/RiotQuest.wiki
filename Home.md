@@ -22,6 +22,7 @@ The library uses Composer for autoloading and dependency management. Here is a l
 - ext-json
 - ext-curl
 - Composer
+- Object Oriented Programming knowledge
 
 ## Installation
 
@@ -35,6 +36,11 @@ $ composer require supergrecko/riot-quest
 
 To get you started, we've created a 3-step guide to working with the framework. 
 
+This guide should get you up and working.
+
+- [Creating the Client](Creating-the-Client)
+- [Sending the Request](Sending-the-Request)
+- [Handling the Response](Handling-the-Response)
 
 # Examples
 
