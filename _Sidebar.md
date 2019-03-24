@@ -14,7 +14,7 @@
 # Framework
 - [Return Types](Return-Types)
     - [Working with Collections](https://github.com/supergrecko/RiotQuest/wiki/Return-Types#working-with-a-collection)
-- [Rate Limiting](Rate-Limting)
+- [Rate Limiting](Rate-Limiting)
 - [Caching](Caching)
     - [Symfony Cache Example](https://github.com/supergrecko/RiotQuest/wiki/Caching#how-to-use-symfonys-cache)
 
