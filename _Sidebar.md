@@ -1,12 +1,12 @@
 # RiotQuest
 - [Home]()
 - [Getting Started](Getting-Started)
-- Examples
+- [Examples](Examples)
 
 # The Basics
-- Creating the Client
-- Sending the Request
-- Handling the Response
+- [Creating the Client](Creating-the-Client)
+- [Sending the Request](Sending-the-Request)
+- [Handling the Response](Handling-the-Response)
 
 # Endpoints
 
