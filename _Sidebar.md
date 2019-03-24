@@ -1,4 +1,5 @@
 # RiotQuest
+- [Home]()
 - Getting Started
 - Examples
 
@@ -11,7 +12,7 @@
 
 # Framework
 - [Return Types](Return-Types)
-- Rate Limiting
-- Caching
+- [Rate Limiting](Rate-Limting)
+- [Caching](Caching)
 
 Licensed under the MIT License
