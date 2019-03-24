@@ -30,6 +30,7 @@ foreach ($collection as $key => $value) {
 // outputs:
 // abc:123def:456
 ?>
+```
 
 # Why?
 
