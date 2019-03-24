@@ -1,6 +1,6 @@
 # RiotQuest
 - [Home]()
-- Getting Started
+- [Getting Started](Getting-Started)
 - Examples
 
 # The Basics
