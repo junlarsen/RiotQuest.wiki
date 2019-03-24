@@ -4,6 +4,14 @@ RiotQuest is a modern PHP 7+ framework for the League of Legends API
 
 The framework aims at giving you a simple way to interact with the API.
 
+Here's a list of some of RiotQuest's features.
+
+- Automatic Rate Limiting: The rate limiter component prevents you from passing the rate limits - no blacklists or 429's! And of course it's automatic!
+- Automatic Caching: The framework caches every successful request - automatically!
+- Custom Collections: Every request returns an object which makes data management significantly easier!
+
+The entire project is licensed under the MIT License.
+
 # Getting Started
 
 ## Prerequisites
