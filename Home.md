@@ -31,6 +31,11 @@ To install RiotQuest, simply install it using Composer.
 $ composer require supergrecko/riot-quest
 ```
 
+## Usage
+
+To get you started, we've created a 3-step guide to working with the framework. 
+
+
 # Examples
 
 Making a request to `https://na1.api.riotgames.com/lol/summoner/v4/summoners/by-name/RiotSchmick?`
