@@ -27,8 +27,8 @@
 - [League](League)
 - [LeagueItem](League-Item)
 - [LeagueItemList](League-Item-List)
-- [LeaguePosition(League-Position)
-- [LeaguePositionList(League-Position-List)
+- [LeaguePosition](League-Position)
+- [LeaguePositionList](League-Position-List)
 - [MiniSeries](Mini-Series)
 - [Summoner](Summoner)
 
