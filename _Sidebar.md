@@ -18,4 +18,18 @@
 - [Caching](Caching)
     - [Symfony Cache Example](https://github.com/supergrecko/RiotQuest/wiki/Caching#how-to-use-symfonys-cache)
 
+# Collections
+- [ChampionInfo](Champion-Info)
+- [ChampionMastery](Champion-Mastery)
+- [ChampionMasteryList](Champion-Mastery-List)
+- [Collection](Collection)
+- [IntList](Int-List)
+- [League](League)
+- [LeagueItem](League-Item)
+- [LeagueItemList](League-Item-List)
+- [LeaguePosition(League-Position)
+- [LeaguePositionList(League-Position-List)
+- [MiniSeries](Mini-Series)
+- [Summoner](Summoner)
+
 Licensed under the MIT License
