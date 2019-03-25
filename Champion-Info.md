@@ -12,5 +12,18 @@ ChampionInfo extends Collection {
     public $freeChampionIds: IntList
 
     public $maxNewPlayerLevel: int
+
 }
 ```
+
+# Properties
+
+| Property | Data Type | Description |
+|----------|-----------|-------------|
+| freeChampionIdsForNewPlayers | [IntList](Int-List) | IntList collection of champions which are free to new players. |
+| freeChampionIds | [IntList](Int-List) | IntList collection of champions which are free for everybody above level 10. |
+| maxNewPlayerLevel | int | The threshold to have access to `freeChampionIdsForNewPlayers`. Passing this level means you will get the regular (`freeChampionIds`) rotation. |
+
+# Methods
+
+This class does not have any class methods.
