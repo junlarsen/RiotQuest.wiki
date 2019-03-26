@@ -1,6 +1,6 @@
-# Champion Info
+#  Champion Mastery
 
-Collection extension for [ChampionInfoDto](https://developer.riotgames.com/api-methods/#champion-v3/GET_getChampionInfo).
+Collection extension for [ChampionMastery](//google.com).
 
 # Class Synopsis
 
@@ -12,6 +12,18 @@ ChampionMastery extends Collection {
     public $championLevel: int
 
     public $championPoints: int
+
+    public $championId: double
+
+    public $championPointsUntilNextLevel: double
+
+    public $lastPlayTime: double
+
+    public $tokensEarned: int
+
+    public $championPointsSinceLastLevel: double
+
+    public $summonerId: string
 
 }
 ```
