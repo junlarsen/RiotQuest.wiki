@@ -9,7 +9,8 @@ Here's a list of some of RiotQuest's features.
 - [Automatic Rate Limiting](Rate-Limiting): The rate limiter component prevents you from passing the rate limits - no blacklists or 429's! And of course it's automatic!
 - [Automatic Caching](Caching): The framework caches every successful request - automatically!
 - [Custom Collections](Return-Types): Every request returns an object which makes data management significantly easier!
-- Standarized with PSR-1, PSR-2, PSR-4 & PSR-16
+- [Environment](Environment): Load API keys using the `$_ENV`!
+- Standardized with PSR-1, PSR-2, PSR-4 & PSR-16
 
 The entire project is licensed under the MIT License.
 
@@ -49,17 +50,6 @@ Making a request to `https://na1.api.riotgames.com/lol/summoner/v4/summoners/by-
 
 ```php
 use RiotQuest\Client;
-use Symfony\Component\Cache\Simple\FilesystemCache;
-
-// initialize the framework
-Client::initialize(
-    new FilesystemCache(), // any PSR-16 compliant Cache Provider, we use Symfony's as an example
-    Client::token(
-        'RGAPI-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx',
-        'STANDARD', // standard api key or TOURNAMENT for tournament key
-        '20:60' // 20 requests per 60 seconds
-    )
-);
 
 // get data!
 $summoner = Client::summoner('na')->name('RiotSchmick');
