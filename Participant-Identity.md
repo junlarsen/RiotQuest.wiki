@@ -18,8 +18,8 @@ ParticipantIdentity extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| player | Player |  |
-| participantId | int |  |
+| `player` | `Player` |  |
+| `participantId` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

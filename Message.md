@@ -28,13 +28,13 @@ Message extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| severity | string |  |
-| author | string |  |
-| created_at | string |  |
-| translations | TranslationList |  |
-| updated_at | string |  |
-| content | string |  |
-| id | string |  |
+| `severity` | `string` |  |
+| `author` | `string` |  |
+| `created_at` | `string` |  |
+| `translations` | `TranslationList` |  |
+| `updated_at` | `string` |  |
+| `content` | `string` |  |
+| `id` | `string` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

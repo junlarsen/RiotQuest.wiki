@@ -18,8 +18,8 @@ TeamBans extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| pickTurn | int |  |
-| championId | int |  |
+| `pickTurn` | `int` |  |
+| `championId` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

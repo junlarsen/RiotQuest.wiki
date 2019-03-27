@@ -22,10 +22,10 @@ Incident extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| active | boolean |  |
-| created_at | string |  |
-| id | double |  |
-| updates | MessageList |  |
+| `active` | `boolean` |  Is this incident still active |
+| `created_at` | `string` |  Timestamp which holds creating date for incident |
+| `id` | `double` |  Id for this incident |
+| `updates` | `MessageList` |  Message updates for this incident |
 # Methods
 
 | Method | Parameters | Return Value | Description |

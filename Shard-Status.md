@@ -26,12 +26,12 @@ ShardStatus extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| name | string |  |
-| region_tag | string |  |
-| hostname | string |  |
-| services | ServiceList |  |
-| locales | StringList |  |
-| slug | string |  |
+| `name` | `string` |  |
+| `region_tag` | `string` |  |
+| `hostname` | `string` |  |
+| `services` | `ServiceList` |  |
+| `locales` | `StringList` |  |
+| `slug` | `string` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

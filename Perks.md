@@ -20,9 +20,9 @@ Perks extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| perkStyle | double |  |
-| perkIds | IntList |  |
-| perkSubStyle | double |  |
+| `perkStyle` | `double` |  |
+| `perkIds` | `IntList` |  |
+| `perkSubStyle` | `double` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

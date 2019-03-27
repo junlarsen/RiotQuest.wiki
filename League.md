@@ -24,11 +24,11 @@ League extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| leagueId | string |  |
-| tier | string |  |
-| entries | LeagueItemList |  |
-| queue | string |  |
-| name | string |  |
+| `leagueId` | `string` |  The league ID of this league |
+| `tier` | `string` |  Which tier this league is |
+| `entries` | `LeagueItemList` |  Players in this league |
+| `queue` | `string` |  Queue type for this league |
+| `name` | `string` |  The league |
 # Methods
 
 | Method | Parameters | Return Value | Description |

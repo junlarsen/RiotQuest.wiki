@@ -30,14 +30,14 @@ Player extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| currentPlatformId | string |  |
-| summonerName | string |  |
-| matchHistoryUri | string |  |
-| platformId | string |  |
-| currentAccountId | string |  |
-| profileIcon | int |  |
-| summonerId | string |  |
-| accountId | string |  |
+| `currentPlatformId` | `string` |  |
+| `summonerName` | `string` |  |
+| `matchHistoryUri` | `string` |  |
+| `platformId` | `string` |  |
+| `currentAccountId` | `string` |  |
+| `profileIcon` | `int` |  |
+| `summonerId` | `string` |  |
+| `accountId` | `string` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

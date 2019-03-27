@@ -46,22 +46,22 @@ TeamStats extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| firstDragon | boolean |  |
-| firstInhibitor | boolean |  |
-| bans | TeamBansList |  |
-| baronKills | int |  |
-| firstRiftHerald | boolean |  |
-| firstBaron | boolean |  |
-| riftHeraldKills | int |  |
-| teamId | int |  |
-| firstBlood | boolean |  |
-| firstTower | boolean |  |
-| vilemawKills | int |  |
-| inhibitorKills | int |  |
-| towerKills | int |  |
-| dominionVictoryScore | int |  |
-| win | string |  |
-| dragonKills | int |  |
+| `firstDragon` | `boolean` |  |
+| `firstInhibitor` | `boolean` |  |
+| `bans` | `TeamBansList` |  |
+| `baronKills` | `int` |  |
+| `firstRiftHerald` | `boolean` |  |
+| `firstBaron` | `boolean` |  |
+| `riftHeraldKills` | `int` |  |
+| `teamId` | `int` |  |
+| `firstBlood` | `boolean` |  |
+| `firstTower` | `boolean` |  |
+| `vilemawKills` | `int` |  |
+| `inhibitorKills` | `int` |  |
+| `towerKills` | `int` |  |
+| `dominionVictoryScore` | `int` |  |
+| `win` | `string` |  |
+| `dragonKills` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

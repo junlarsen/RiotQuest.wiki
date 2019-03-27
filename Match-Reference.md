@@ -32,19 +32,19 @@ MatchReference extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| lane | string |  |
-| gameId | double |  |
-| champion | int |  |
-| platformId | string |  |
-| season | int |  |
-| queue | int |  |
-| role | string |  |
-| timestamp | double |  |
+| `lane` | `string` |  |
+| `gameId` | `double` |  |
+| `champion` | `int` |  |
+| `platformId` | `string` |  |
+| `season` | `int` |  |
+| `queue` | `int` |  |
+| `role` | `string` |  |
+| `timestamp` | `double` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| getMatch  |  void  | mixed | Get the current match for this reference |
+| `getMatch`  | ` void ` | `mixed` | Get the current match for this reference |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

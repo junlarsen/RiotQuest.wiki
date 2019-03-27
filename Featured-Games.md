@@ -18,8 +18,8 @@ FeaturedGames extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| clientRefreshInterval | double |  |
-| gameList | FeaturedGameInfoList |  |
+| `clientRefreshInterval` | `double` |  |
+| `gameList` | `FeaturedGameInfoList` |  List of games featured at the moment |
 # Methods
 
 | Method | Parameters | Return Value | Description |

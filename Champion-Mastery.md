@@ -32,15 +32,15 @@ ChampionMastery extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| chestGranted | boolean |  |
-| championLevel | int |  |
-| championPoints | int |  |
-| championId | double |  |
-| championPointsUntilNextLevel | double |  |
-| lastPlayTime | double |  |
-| tokensEarned | int |  |
-| championPointsSinceLastLevel | double |  |
-| summonerId | string |  |
+| `chestGranted` | `boolean` |  Has a chest been earned this season for this champion |
+| `championLevel` | `int` |  Mastery level on champion |
+| `championPoints` | `int` |  Number of points on champion |
+| `championId` | `double` |  The champion ID |
+| `championPointsUntilNextLevel` | `double` |  Points until next mastery level |
+| `lastPlayTime` | `double` |  Unix Timestamp of last playtime |
+| `tokensEarned` | `int` |  Mastery tokens earned towards graduation |
+| `championPointsSinceLastLevel` | `double` |  Points earned since last level |
+| `summonerId` | `string` |  The summoner ID |
 # Methods
 
 | Method | Parameters | Return Value | Description |

@@ -20,9 +20,9 @@ Translation extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| locale | string |  |
-| content | string |  |
-| heading | string |  |
+| `locale` | `string` |  |
+| `content` | `string` |  |
+| `heading` | `string` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

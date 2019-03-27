@@ -22,6 +22,8 @@ $summoner = Client::summoner('euw', 3600)->name('supergrecko');
 ?>
 ```
 
+> The above example uses something named "manual loading". RiotQuest provides automatic API key loading using Environment variables. Head over to [Creating the Client](Creating-the-Client) for more info.
+
 The above example will get the summoner info for the summoner name `supergrecko` on the EUW server, and cache the result for 3600 seconds.
 
 You can now access the data like this:
@@ -29,6 +31,10 @@ You can now access the data like this:
 ```php
 echo $summoner['summonerName']; // outputs: supergrecko
 echo $summoner['profileIconId']; // outputs: 29
+
+// you can also access data like this:
+echo $summoner->summonerName;
+echo $summoner->profileIconId;
 ```
 
 # Next steps

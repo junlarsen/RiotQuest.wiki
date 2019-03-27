@@ -42,24 +42,24 @@ Summoner extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| id | string |  |
-| accountId | string |  |
-| puuid | string |  |
-| name | string |  |
-| profileIconId | int |  |
-| revisionDate | double |  |
-| summonerLevel | int |  |
+| `id` | `string` |  |
+| `accountId` | `string` |  |
+| `puuid` | `string` |  |
+| `name` | `string` |  |
+| `profileIconId` | `int` |  |
+| `revisionDate` | `double` |  |
+| `summonerLevel` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| getIconLink  | any $provider = ddragon | string | Get the current summoner icon link |
-| rankedPositions  |  void  | mixed | Get the ranked positions for summoner |
-| matchlist  |  void  | mixed | Get the matchlist for summoner |
-| masteryScore  |  void  | mixed | Get the total mastery score for summoner |
-| masteries  |  void  | mixed | Get all masteries for summoner |
-| liveGame  |  void  | mixed | Get the live game for summoner |
-| code  |  void  | mixed | Get the set third-party-code for summoner |
+| `getIconLink`  | `any $provider = ddragon` | `string` | Get the current summoner icon link |
+| `rankedPositions`  | ` void ` | `mixed` | Get the ranked positions for summoner |
+| `matchlist`  | ` void ` | `mixed` | Get the matchlist for summoner |
+| `masteryScore`  | ` void ` | `mixed` | Get the total mastery score for summoner |
+| `masteries`  | ` void ` | `mixed` | Get all masteries for summoner |
+| `liveGame`  | ` void ` | `mixed` | Get the live game for summoner |
+| `code`  | ` void ` | `mixed` | Get the set third-party-code for summoner |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

@@ -36,17 +36,17 @@ FeaturedGameInfo extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| gameId | double |  |
-| gameStartTime | double |  |
-| platformId | string |  |
-| gameMode | string |  |
-| mapId | double |  |
-| gameType | string |  |
-| bannedChampions | BannedChampionList |  |
-| observers | Observer |  |
-| participants | ParticipantList |  |
-| gameLength | double |  |
-| gameQueueConfigId | double |  |
+| `gameId` | `double` |  Game ID for this game |
+| `gameStartTime` | `double` |  Unix timestamp of when this game started |
+| `platformId` | `string` |  Platform game is being played on |
+| `gameMode` | `string` |  Game mode game is being played |
+| `mapId` | `double` |  Map game is being played on |
+| `gameType` | `string` |  Game type of game |
+| `bannedChampions` | `BannedChampionList` |  Banned champions in this game |
+| `observers` | `Observer` |  Observers for this game |
+| `participants` | `ParticipantList` |  List of participants in game |
+| `gameLength` | `double` |  Length game has been going for |
+| `gameQueueConfigId` | `double` |  Queue ID of game |
 # Methods
 
 | Method | Parameters | Return Value | Description |

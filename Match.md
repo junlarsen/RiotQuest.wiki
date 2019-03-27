@@ -40,19 +40,19 @@ Match extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| seasonId | int |  |
-| queueId | int |  |
-| gameId | double |  |
-| participantIdentities | ParticipantIdentityList |  |
-| gameVersion | string |  |
-| platformId | string |  |
-| gameMode | string |  |
-| mapId | int |  |
-| gameType | string |  |
-| teams | TeamStatsList |  |
-| participants | MatchParticipantList |  |
-| gameDuration | double |  |
-| gameCreation | double |  |
+| `seasonId` | `int` |  |
+| `queueId` | `int` |  |
+| `gameId` | `double` |  |
+| `participantIdentities` | `ParticipantIdentityList` |  |
+| `gameVersion` | `string` |  |
+| `platformId` | `string` |  |
+| `gameMode` | `string` |  |
+| `mapId` | `int` |  |
+| `gameType` | `string` |  |
+| `teams` | `TeamStatsList` |  |
+| `participants` | `MatchParticipantList` |  |
+| `gameDuration` | `double` |  |
+| `gameCreation` | `double` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

@@ -18,8 +18,8 @@ MatchTimeline extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| frames | MatchFrameList |  |
-| frameInterval | double |  |
+| `frames` | `MatchFrameList` |  |
+| `frameInterval` | `double` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

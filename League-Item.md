@@ -36,17 +36,17 @@ LeagueItem extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| summonerName | string |  |
-| hotStreak | boolean |  |
-| miniSeries | MiniSeries |  |
-| wins | int |  |
-| veteran | boolean |  |
-| losses | int |  |
-| freshBlood | boolean |  |
-| inactive | boolean |  |
-| rank | string |  |
-| summonerId | string |  |
-| leaguePoints | int |  |
+| `summonerName` | `string` |  Summoner name of player |
+| `hotStreak` | `boolean` |  Is player on hot |
+| `miniSeries` | `MiniSeries` |  Promotion series |
+| `wins` | `int` |  Number of wins in this season |
+| `veteran` | `boolean` |  Has player played over 100 games in this league |
+| `losses` | `int` |  Number of losses this season |
+| `freshBlood` | `boolean` |  Did player recently join this league |
+| `inactive` | `boolean` |  Is this player decaying |
+| `rank` | `string` |  Rank of player |
+| `summonerId` | `string` |  Summoner ID of player |
+| `leaguePoints` | `int` |  LP for player |
 # Methods
 
 | Method | Parameters | Return Value | Description |

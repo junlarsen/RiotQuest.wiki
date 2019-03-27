@@ -34,16 +34,16 @@ MatchParticipant extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| stats | ParticipantStats |  |
-| participantId | int |  |
-| runes | RuneList |  |
-| timeline | ParticipantTimeline |  |
-| teamId | int |  |
-| spell1Id | int |  |
-| spell2Id | int |  |
-| masteries | MasteryList |  |
-| highestAchievedSeasonTier | string |  |
-| championId | int |  |
+| `stats` | `ParticipantStats` |  |
+| `participantId` | `int` |  |
+| `runes` | `RuneList` |  |
+| `timeline` | `ParticipantTimeline` |  |
+| `teamId` | `int` |  |
+| `spell1Id` | `int` |  |
+| `spell2Id` | `int` |  |
+| `masteries` | `MasteryList` |  |
+| `highestAchievedSeasonTier` | `string` |  |
+| `championId` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

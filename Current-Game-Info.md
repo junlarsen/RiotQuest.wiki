@@ -36,17 +36,17 @@ CurrentGameInfo extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| gameId | double |  |
-| gameStartTime | double |  |
-| platformId | string |  |
-| gameMode | string |  |
-| mapId | double |  |
-| gameType | string |  |
-| bannedChampions | BannedChampionList |  |
-| observers | Observer |  |
-| participants | CurrentGameParticipantList |  |
-| gameLength | double |  |
-| gameQueueConfigId | double |  |
+| `gameId` | `double` |  Game ID for the live game |
+| `gameStartTime` | `double` |  Unix timestamp for game start |
+| `platformId` | `string` |  Platform game is being played on |
+| `gameMode` | `string` |  Game mode which is being played |
+| `mapId` | `double` |  Map which is being played |
+| `gameType` | `string` |  Game type which is being played |
+| `bannedChampions` | `BannedChampionList` |  List of banned champions |
+| `observers` | `Observer` |  Observer for this game |
+| `participants` | `CurrentGameParticipantList` |  List of participants in this game |
+| `gameLength` | `double` |  Length this game has been going for |
+| `gameQueueConfigId` | `double` |  Queue ID for this game |
 # Methods
 
 | Method | Parameters | Return Value | Description |

@@ -20,9 +20,9 @@ ChampionInfo extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| freeChampionIdsForNewPlayers | IntList |  |
-| freeChampionIds | IntList |  |
-| maxNewPlayerLevel | int |  |
+| `freeChampionIdsForNewPlayers` | `IntList` |  List of champions that are free for level  |
+| `freeChampionIds` | `IntList` |  List of champions that are free for everybody else |
+| `maxNewPlayerLevel` | `int` |  Threshold to keep the forNewPlayers rotation |
 # Methods
 
 | Method | Parameters | Return Value | Description |

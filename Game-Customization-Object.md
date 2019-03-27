@@ -18,8 +18,8 @@ GameCustomizationObject extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| category | string |  |
-| content | string |  |
+| `category` | `string` |  |
+| `content` | `string` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

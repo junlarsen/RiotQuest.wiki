@@ -22,8 +22,8 @@ IntList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| avg  |  void  | float,int | Returns average of list |
-| sum  |  void  | float,int | Returns sum of all items |
+| `avg`  | ` void ` | `float,int` | Returns average of list |
+| `sum`  | ` void ` | `float,int` | Returns sum of all items |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

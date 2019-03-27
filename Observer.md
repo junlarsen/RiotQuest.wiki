@@ -16,7 +16,7 @@ Observer extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| encryptionKey | string |  |
+| `encryptionKey` | `string` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

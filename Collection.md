@@ -58,26 +58,26 @@ Collection extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| __construct  | any $stack | void | Create a new Collection |
-| setRegion  | any $region | void | Set request origin region |
-| put  | any $key, any $value | $this | Adds a key and value pair into collection |
-| all  |  void  | array | Gets all the items |
-| merge  | any $stack | Collection | Merges two stacks |
-| json  |  void  | false,string | Json encodes the stack |
-| exists  | any $key | bool | Performs array_key_exists on collection |
-| each  | Closure $closure | $this | Runs a foreach on collection calling Closure each time |
-| filter  | Closure $closure | array | Performs an array_filter on collection |
-| keys  |  void  | array | Get array keys for collection |
-| map  | Closure $closure | array | Performs an array_map on collection |
-| count  | any $recursive = 0 | int | Count of items in array |
-| offsetGet  | any $offset | mixed,null | ArrayAccess implementation |
-| offsetSet  | any $offset, any $value | void | ArrayAccess implementation |
-| offsetUnset  | any $offset | void | ArrayAccess implementation |
-| offsetExists  | any $offset | bool | ArrayAccess implementation |
-| getIterator  |  void  | ArrayIterator,\Traversable | ArrayIterator implementation |
-| serialize  |  void  | string | Serializes the stack |
-| unserialize  | any $serialized | mixed,void | Unserialize a stack |
-| __get  | any $key | mixed,null |  |
+| `__construct`  | `any $stack` | `void` | Create a new Collection |
+| `setRegion`  | `any $region` | `void` | Set request origin region |
+| `put`  | `any $key, any $value` | `$this` | Adds a key and value pair into collection |
+| `all`  | ` void ` | `array` | Gets all the items |
+| `merge`  | `any $stack` | `Collection` | Merges two stacks |
+| `json`  | ` void ` | `false,string` | Json encodes the stack |
+| `exists`  | `any $key` | `bool` | Performs array_key_exists on collection |
+| `each`  | `Closure $closure` | `$this` | Runs a foreach on collection calling Closure each time |
+| `filter`  | `Closure $closure` | `array` | Performs an array_filter on collection |
+| `keys`  | ` void ` | `array` | Get array keys for collection |
+| `map`  | `Closure $closure` | `array` | Performs an array_map on collection |
+| `count`  | `any $recursive = 0` | `int` | Count of items in array |
+| `offsetGet`  | `any $offset` | `mixed,null` | ArrayAccess implementation |
+| `offsetSet`  | `any $offset, any $value` | `void` | ArrayAccess implementation |
+| `offsetUnset`  | `any $offset` | `void` | ArrayAccess implementation |
+| `offsetExists`  | `any $offset` | `bool` | ArrayAccess implementation |
+| `getIterator`  | ` void ` | `ArrayIterator,\Traversable` | ArrayIterator implementation |
+| `serialize`  | ` void ` | `string` | Serializes the stack |
+| `unserialize`  | `any $serialized` | `mixed,void` | Unserialize a stack |
+| `__get`  | `any $key` | `mixed,null` |  |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

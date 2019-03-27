@@ -20,9 +20,9 @@ MatchFrame extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| timestamp | double |  |
-| participantFrames | MatchParticipantFrameList |  |
-| events | MatchEventList |  |
+| `timestamp` | `double` |  |
+| `participantFrames` | `MatchParticipantFrameList` |  |
+| `events` | `MatchEventList` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

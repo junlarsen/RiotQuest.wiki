@@ -60,3 +60,51 @@ The League V4 endpoints are located under the `Client::league` methods.
 | `League::master()` | `string $queue`: Game Queue | [League](League) | Get the current master ladder. |
 | `League::grandmaster()` | `string $queue`: Game Queue | [League](League) | Get the current grandmaster ladder. |
 | `League::positions()` | `string $id`: Encrypted Summoner ID | [LeaguePositionList](League-Position-List) | Get the current positions for a summoner |
+
+## LOL Status V3
+
+The LOL Status V3 endpoints are located under the `Client::status` methods.
+
+| Method | Arguments | Response Type | Description |
+|--------|-----------|---------------|-------------|
+| `Status::shard()` | None | [ShardData](Shard-Data) | Gets the current league status data. |
+
+## Match V4
+
+The Match V4 endpoints are located under the `Client::match` methods.
+
+| Method | Arguments | Response Type | Description |
+|--------|-----------|---------------|-------------|
+| `Match::id()` | `double $id`: Game ID | [Match](Match) | Get the data for the given match. |
+| `Match::list()`, `string $id`: Encrypted Account ID | [MatchHistory](Match-History) | Get the match list for given account id. |
+| `Match::timeline()` | `double $id`: Game ID | [MatchTimeline](Match-Timeline) | Get the timeline for given match. |
+
+> RiotQuest does not support Tournament related endpoints at the moment.
+
+## Spectator V4
+
+The Spectator V4 endpoints are located under the `Client::spectator` methods.
+
+| Method | Arguments | Response Type | Description |
+|--------|-----------|---------------|-------------|
+| `Spectator::featured()` | None | [FeaturedGameInfoList](Featured-Game-Info-List) | Get the featured games. |
+| `Spectator::live()` | `string $id`: Encrypted Summoner ID | [CurrentGameInfo](Current-Game-Info) | Get the live game of a summoner. |
+
+## Summoner V4
+
+The Summoner V4 endpoints are located under the `Client::summoner` methods.
+
+| Method | Arguments | Response Type | Description |
+|--------|-----------|---------------|-------------|
+| `Summoner::name()` | `string $id`: Summoner Name | [Summoner](Summoner) | Get the summoner by name. |
+| `Summoner::id()` | `string $id`: Encrypted Summoner ID | [Summoner](Summoner) | Get the summoner by encrypted summoner id. |
+| `Summoner::account()` | `string $id`: Encrypted Account ID | [Summoner](Summoner) | Get the summoner by encrypted account id. |
+| `Summoner::unique()` | `string $id`: PUUID | [Summoner](Summoner) | Get the summoner by PUUID. |
+
+## Third Party Code V4
+
+The Third Party Code V4 endpoints are located under the `Client::code` methods.
+
+| Method | Arguments | Response Type | Description |
+|--------|-----------|---------------|-------------|
+| `Code::id()` | `string $id`: Encrypted Summoner ID | String | Get the summoners third party code. |

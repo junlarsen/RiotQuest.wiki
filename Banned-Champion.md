@@ -20,9 +20,9 @@ BannedChampion extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| pickTurn | int |  |
-| championId | double |  |
-| teamId | double |  |
+| `pickTurn` | `int` |  The pick turn this ban was made |
+| `championId` | `double` |  The champion ID for the ban |
+| `teamId` | `double` |  ID for the team who banned this champion |
 # Methods
 
 | Method | Parameters | Return Value | Description |

@@ -18,8 +18,8 @@ Rune extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| runeId | int |  |
-| rank | int |  |
+| `runeId` | `int` |  |
+| `rank` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

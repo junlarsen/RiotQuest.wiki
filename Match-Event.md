@@ -60,29 +60,29 @@ MatchEvent extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| eventType | string |  |
-| towerType | string |  |
-| teamId | int |  |
-| ascendedType | string |  |
-| killerId | int |  |
-| levelUpType | string |  |
-| pointCaptured | string |  |
-| assistingParticipantIds | IntList |  |
-| wardType | string |  |
-| monsterType | string |  |
-| type | string |  |
-| skillSlot | int |  |
-| victimId | int |  |
-| timestamp | double |  |
-| afterId | int |  |
-| monsterSubType | string |  |
-| laneType | string |  |
-| itemId | int |  |
-| participantId | int |  |
-| buildingType | string |  |
-| creatorId | int |  |
-| position | MatchPosition |  |
-| beforeId | int |  |
+| `eventType` | `string` |  |
+| `towerType` | `string` |  |
+| `teamId` | `int` |  |
+| `ascendedType` | `string` |  |
+| `killerId` | `int` |  |
+| `levelUpType` | `string` |  |
+| `pointCaptured` | `string` |  |
+| `assistingParticipantIds` | `IntList` |  |
+| `wardType` | `string` |  |
+| `monsterType` | `string` |  |
+| `type` | `string` |  |
+| `skillSlot` | `int` |  |
+| `victimId` | `int` |  |
+| `timestamp` | `double` |  |
+| `afterId` | `int` |  |
+| `monsterSubType` | `string` |  |
+| `laneType` | `string` |  |
+| `itemId` | `int` |  |
+| `participantId` | `int` |  |
+| `buildingType` | `string` |  |
+| `creatorId` | `int` |  |
+| `position` | `MatchPosition` |  |
+| `beforeId` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

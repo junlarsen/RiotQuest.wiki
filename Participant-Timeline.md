@@ -34,16 +34,16 @@ ParticipantTimeline extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| lane | string |  |
-| participantId | int |  |
-| csDiffPerMinDeltas | IntList |  |
-| goldPerMinDeltas | IntList |  |
-| xpDiffPerMinDeltas | IntList |  |
-| creepsPerMinDeltas | IntList |  |
-| xpPerMinDeltas | IntList |  |
-| role | string |  |
-| damageTakenDiffPerMinDeltas | IntList |  |
-| damageTakenPerMinDeltas | IntList |  |
+| `lane` | `string` |  |
+| `participantId` | `int` |  |
+| `csDiffPerMinDeltas` | `IntList` |  |
+| `goldPerMinDeltas` | `IntList` |  |
+| `xpDiffPerMinDeltas` | `IntList` |  |
+| `creepsPerMinDeltas` | `IntList` |  |
+| `xpPerMinDeltas` | `IntList` |  |
+| `role` | `string` |  |
+| `damageTakenDiffPerMinDeltas` | `IntList` |  |
+| `damageTakenPerMinDeltas` | `IntList` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

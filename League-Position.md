@@ -52,29 +52,29 @@ LeaguePosition extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| queueType | string |  |
-| summonerName | string |  |
-| position | string |  |
-| hotStreak | boolean |  |
-| miniSeries | MiniSeries |  |
-| wins | int |  |
-| veteran | boolean |  |
-| losses | int |  |
-| rank | string |  |
-| leagueId | string |  |
-| inactive | boolean |  |
-| freshBlood | boolean |  |
-| leagueName | string |  |
-| tier | string |  |
-| summonerId | string |  |
-| leaguePoints | int |  |
+| `queueType` | `string` |  |
+| `summonerName` | `string` |  |
+| `position` | `string` |  |
+| `hotStreak` | `boolean` |  |
+| `miniSeries` | `MiniSeries` |  |
+| `wins` | `int` |  |
+| `veteran` | `boolean` |  |
+| `losses` | `int` |  |
+| `rank` | `string` |  |
+| `leagueId` | `string` |  |
+| `inactive` | `boolean` |  |
+| `freshBlood` | `boolean` |  |
+| `leagueName` | `string` |  |
+| `tier` | `string` |  |
+| `summonerId` | `string` |  |
+| `leaguePoints` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| winrate  |  void  | void |  |
-| name  |  void  | void |  |
-| games  |  void  | void |  |
+| `winrate`  | ` void ` | `void` |  |
+| `name`  | ` void ` | `void` |  |
+| `games`  | ` void ` | `void` |  |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

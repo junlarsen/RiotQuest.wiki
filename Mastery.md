@@ -18,8 +18,8 @@ Mastery extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| masteryId | int |  |
-| rank | int |  |
+| `masteryId` | `int` |  |
+| `rank` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

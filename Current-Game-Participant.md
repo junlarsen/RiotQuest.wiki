@@ -34,16 +34,16 @@ CurrentGameParticipant extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| profileIconId | double |  |
-| championId | double |  |
-| summonerName | string |  |
-| gameCustomizationObjects | GameCustomizationObjectList |  |
-| bot | boolean |  |
-| perks | Perks |  |
-| spell1Id | double |  |
-| spell2Id | double |  |
-| teamId | double |  |
-| summonerId | string |  |
+| `profileIconId` | `double` |  Summoner Icon ID |
+| `championId` | `double` |  Champion ID which player is playing |
+| `summonerName` | `string` |  Summoner name of player |
+| `gameCustomizationObjects` | `GameCustomizationObjectList` |  Game customization objects |
+| `bot` | `boolean` |  Is player a bot |
+| `perks` | `Perks` |  Current runes summoner is using |
+| `spell1Id` | `double` |  Spell slot one ID |
+| `spell2Id` | `double` |  Spell slot two ID |
+| `teamId` | `double` |  Team ID for player |
+| `summonerId` | `string` |  Summoner ID of player |
 # Methods
 
 | Method | Parameters | Return Value | Description |

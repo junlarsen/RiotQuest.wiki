@@ -28,13 +28,13 @@ Participant extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| profileIconId | double |  |
-| championId | double |  |
-| summonerName | string |  |
-| bot | boolean |  |
-| spell1Id | double |  |
-| spell2Id | double |  |
-| teamId | double |  |
+| `profileIconId` | `double` |  |
+| `championId` | `double` |  |
+| `summonerName` | `string` |  |
+| `bot` | `boolean` |  |
+| `spell1Id` | `double` |  |
+| `spell2Id` | `double` |  |
+| `teamId` | `double` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |

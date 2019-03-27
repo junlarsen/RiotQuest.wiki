@@ -34,16 +34,16 @@ MatchParticipantFrame extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| totalGold | int |  |
-| teamScore | int |  |
-| participantId | int |  |
-| level | int |  |
-| currentGold | int |  |
-| minionsKilled | int |  |
-| dominionScore | int |  |
-| position | MatchPosition |  |
-| xp | int |  |
-| jungleMinionsKilled | int |  |
+| `totalGold` | `int` |  |
+| `teamScore` | `int` |  |
+| `participantId` | `int` |  |
+| `level` | `int` |  |
+| `currentGold` | `int` |  |
+| `minionsKilled` | `int` |  |
+| `dominionScore` | `int` |  |
+| `position` | `MatchPosition` |  |
+| `xp` | `int` |  |
+| `jungleMinionsKilled` | `int` |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |
