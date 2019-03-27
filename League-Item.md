@@ -1,4 +1,4 @@
-#  League Item
+# LeagueItem
 
 Collection extension for [LeagueItem](//google.com).
 
@@ -7,28 +7,27 @@ Collection extension for [LeagueItem](//google.com).
 ```php
 LeagueItem extends Collection {
 
-    public $summonerName: string
+    Collection::__construct( any $stack ): void
 
-    public $hotStreak: boolean
-
-    public $miniSeries: MiniSeries
-
-    public $wins: int
-
-    public $veteran: boolean
-
-    public $losses: int
-
-    public $freshBlood: boolean
-
-    public $inactive: boolean
-
-    public $rank: string
-
-    public $summonerId: string
-
-    public $leaguePoints: int
-
+    Collection::setRegion( any $region ): void
+    Collection::put( any $key, any $value ): $this
+    Collection::all( void ): array
+    Collection::merge( any $stack ): Collection
+    Collection::json( void ): false|string
+    Collection::exists( any $key ): bool
+    Collection::each( Closure $closure ): $this
+    Collection::filter( Closure $closure ): array
+    Collection::keys( void ): array
+    Collection::map( Closure $closure ): array
+    Collection::count( any $recursive = 0 ): int
+    Collection::offsetGet( any $offset ): mixed|null
+    Collection::offsetSet( any $offset, any $value ): void
+    Collection::offsetUnset( any $offset ): void
+    Collection::offsetExists( any $offset ): bool
+    Collection::getIterator( void ): ArrayIterator|\Traversable
+    Collection::serialize( void ): string
+    Collection::unserialize( any $serialized ): mixed|void
+    Collection::__get( any $key ): mixed|null
 }
 ```
 
@@ -40,3 +39,4 @@ LeagueItem extends Collection {
 # Methods
 
 This class does not have any class methods.
+

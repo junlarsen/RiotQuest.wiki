@@ -1,4 +1,4 @@
-#  League Position
+# LeaguePosition
 
 Collection extension for [LeaguePosition](//google.com).
 
@@ -7,38 +7,30 @@ Collection extension for [LeaguePosition](//google.com).
 ```php
 LeaguePosition extends Collection {
 
-    public $queueType: string
+    LeaguePosition::winrate( void ): void
+    LeaguePosition::name( void ): void
+    LeaguePosition::games( void ): void
+    Collection::__construct( any $stack ): void
 
-    public $summonerName: string
-
-    public $position: string
-
-    public $hotStreak: boolean
-
-    public $miniSeries: MiniSeries
-
-    public $wins: int
-
-    public $veteran: boolean
-
-    public $losses: int
-
-    public $rank: string
-
-    public $leagueId: string
-
-    public $inactive: boolean
-
-    public $freshBlood: boolean
-
-    public $leagueName: string
-
-    public $tier: string
-
-    public $summonerId: string
-
-    public $leaguePoints: int
-
+    Collection::setRegion( any $region ): void
+    Collection::put( any $key, any $value ): $this
+    Collection::all( void ): array
+    Collection::merge( any $stack ): Collection
+    Collection::json( void ): false|string
+    Collection::exists( any $key ): bool
+    Collection::each( Closure $closure ): $this
+    Collection::filter( Closure $closure ): array
+    Collection::keys( void ): array
+    Collection::map( Closure $closure ): array
+    Collection::count( any $recursive = 0 ): int
+    Collection::offsetGet( any $offset ): mixed|null
+    Collection::offsetSet( any $offset, any $value ): void
+    Collection::offsetUnset( any $offset ): void
+    Collection::offsetExists( any $offset ): bool
+    Collection::getIterator( void ): ArrayIterator|\Traversable
+    Collection::serialize( void ): string
+    Collection::unserialize( any $serialized ): mixed|void
+    Collection::__get( any $key ): mixed|null
 }
 ```
 
@@ -50,3 +42,4 @@ LeaguePosition extends Collection {
 # Methods
 
 This class does not have any class methods.
+
