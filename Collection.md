@@ -1,6 +1,6 @@
 # Collection
 
-Collection extension for [Collection](//google.com).
+Collection extension for [Collection](https://github.com/supergrecko/RiotQuest/wiki/Return-Types).
 
 # Class Synopsis
 
@@ -9,25 +9,43 @@ Collection extends Collection {
 
     public Collection::__construct( any $stack ): void
 
-    public Collection::setRegion( any $region ): void
-    public Collection::put( any $key, any $value ): $this
-    public Collection::all( void ): array
-    public Collection::merge( any $stack ): Collection
-    public Collection::json( void ): false|string
-    public Collection::exists( any $key ): bool
-    public Collection::each( Closure $closure ): $this
-    public Collection::filter( Closure $closure ): array
-    public Collection::keys( void ): array
-    public Collection::map( Closure $closure ): array
-    public Collection::count( any $recursive = 0 ): int
-    public Collection::offsetGet( any $offset ): mixed|null
-    public Collection::offsetSet( any $offset, any $value ): void
-    public Collection::offsetUnset( any $offset ): void
-    public Collection::offsetExists( any $offset ): bool
-    public Collection::getIterator( void ): ArrayIterator|\Traversable
-    public Collection::serialize( void ): string
-    public Collection::unserialize( any $serialized ): mixed|void
-    public Collection::__get( any $key ): mixed|null
+    public Collection::setRegion( any $region ): void
+
+    public Collection::put( any $key, any $value ): $this
+
+    public Collection::all( void ): array
+
+    public Collection::merge( any $stack ): Collection
+
+    public Collection::json( void ): false|string
+
+    public Collection::exists( any $key ): bool
+
+    public Collection::each( Closure $closure ): $this
+
+    public Collection::filter( Closure $closure ): array
+
+    public Collection::keys( void ): array
+
+    public Collection::map( Closure $closure ): array
+
+    public Collection::count( any $recursive = 0 ): int
+
+    public Collection::offsetGet( any $offset ): mixed|null
+
+    public Collection::offsetSet( any $offset, any $value ): void
+
+    public Collection::offsetUnset( any $offset ): void
+
+    public Collection::offsetExists( any $offset ): bool
+
+    public Collection::getIterator( void ): ArrayIterator|\Traversable
+
+    public Collection::serialize( void ): string
+
+    public Collection::unserialize( any $serialized ): mixed|void
+
+    public Collection::__get( any $key ): mixed|null
 
 }
 ```
@@ -36,29 +54,30 @@ Collection extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-
 # Methods
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| __construct  | asdf | void | Create a new Collection |
-| setRegion  | asdf | void | Set request origin region |
-| put  | asdf | $this | Adds a key and value pair into collection |
-| all  | asdf | array | Gets all the items |
-| merge  | asdf | Collection | Merges two stacks |
-| json  | asdf | false|string | Json encodes the stack |
-| exists  | asdf | bool | Performs array_key_exists on collection |
-| each  | asdf | $this | Runs a foreach on collection calling Closure each time |
-| filter  | asdf | array | Performs an array_filter on collection |
-| keys  | asdf | array | Get array keys for collection |
-| map  | asdf | array | Performs an array_map on collection |
-| count  | asdf | int | Count of items in array |
-| offsetGet  | asdf | mixed|null | ArrayAccess implementation |
-| offsetSet  | asdf | void | ArrayAccess implementation |
-| offsetUnset  | asdf | void | ArrayAccess implementation |
-| offsetExists  | asdf | bool | ArrayAccess implementation |
-| getIterator  | asdf | ArrayIterator|\Traversable | ArrayIterator implementation |
-| serialize  | asdf | string | Serializes the stack |
-| unserialize  | asdf | mixed|void | Unserialize a stack |
-| __get  | asdf | mixed|null |  |
+| __construct  | any $stack | void | Create a new Collection |
+| setRegion  | any $region | void | Set request origin region |
+| put  | any $key, any $value | $this | Adds a key and value pair into collection |
+| all  |  void  | array | Gets all the items |
+| merge  | any $stack | Collection | Merges two stacks |
+| json  |  void  | false,string | Json encodes the stack |
+| exists  | any $key | bool | Performs array_key_exists on collection |
+| each  | Closure $closure | $this | Runs a foreach on collection calling Closure each time |
+| filter  | Closure $closure | array | Performs an array_filter on collection |
+| keys  |  void  | array | Get array keys for collection |
+| map  | Closure $closure | array | Performs an array_map on collection |
+| count  | any $recursive = 0 | int | Count of items in array |
+| offsetGet  | any $offset | mixed,null | ArrayAccess implementation |
+| offsetSet  | any $offset, any $value | void | ArrayAccess implementation |
+| offsetUnset  | any $offset | void | ArrayAccess implementation |
+| offsetExists  | any $offset | bool | ArrayAccess implementation |
+| getIterator  |  void  | ArrayIterator,\Traversable | ArrayIterator implementation |
+| serialize  |  void  | string | Serializes the stack |
+| unserialize  | any $serialized | mixed,void | Unserialize a stack |
+| __get  | any $key | mixed,null |  |
+
+> This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

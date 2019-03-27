@@ -1,12 +1,43 @@
 # TeamStats
 
-Collection extension for [TeamStats](//google.com).
+Collection extension for [TeamStats](https://developer.riotgames.com/api-methods/#match-v4/GET_getMatch).
 
 # Class Synopsis
 
 ```php
 TeamStats extends Collection {
 
+    public firstDragon: boolean
+
+    public firstInhibitor: boolean
+
+    public bans: TeamBansList
+
+    public baronKills: int
+
+    public firstRiftHerald: boolean
+
+    public firstBaron: boolean
+
+    public riftHeraldKills: int
+
+    public teamId: int
+
+    public firstBlood: boolean
+
+    public firstTower: boolean
+
+    public vilemawKills: int
+
+    public inhibitorKills: int
+
+    public towerKills: int
+
+    public dominionVictoryScore: int
+
+    public win: string
+
+    public dragonKills: int
 
 }
 ```
@@ -15,29 +46,26 @@ TeamStats extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-
+| firstDragon | boolean |  |
+| firstInhibitor | boolean |  |
+| bans | TeamBansList |  |
+| baronKills | int |  |
+| firstRiftHerald | boolean |  |
+| firstBaron | boolean |  |
+| riftHeraldKills | int |  |
+| teamId | int |  |
+| firstBlood | boolean |  |
+| firstTower | boolean |  |
+| vilemawKills | int |  |
+| inhibitorKills | int |  |
+| towerKills | int |  |
+| dominionVictoryScore | int |  |
+| win | string |  |
+| dragonKills | int |  |
 # Methods
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| __construct  | asdf | void | Create a new Collection |
-| setRegion  | asdf | void | Set request origin region |
-| put  | asdf | $this | Adds a key and value pair into collection |
-| all  | asdf | array | Gets all the items |
-| merge  | asdf | Collection | Merges two stacks |
-| json  | asdf | false|string | Json encodes the stack |
-| exists  | asdf | bool | Performs array_key_exists on collection |
-| each  | asdf | $this | Runs a foreach on collection calling Closure each time |
-| filter  | asdf | array | Performs an array_filter on collection |
-| keys  | asdf | array | Get array keys for collection |
-| map  | asdf | array | Performs an array_map on collection |
-| count  | asdf | int | Count of items in array |
-| offsetGet  | asdf | mixed|null | ArrayAccess implementation |
-| offsetSet  | asdf | void | ArrayAccess implementation |
-| offsetUnset  | asdf | void | ArrayAccess implementation |
-| offsetExists  | asdf | bool | ArrayAccess implementation |
-| getIterator  | asdf | ArrayIterator|\Traversable | ArrayIterator implementation |
-| serialize  | asdf | string | Serializes the stack |
-| unserialize  | asdf | mixed|void | Unserialize a stack |
-| __get  | asdf | mixed|null |  |
+
+> This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 
