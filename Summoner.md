@@ -7,34 +7,14 @@ Collection extension for [Summoner](//google.com).
 ```php
 Summoner extends Collection {
 
-    Summoner::getIconLink( any $provider = ddragon ): string
-    Summoner::rankedPositions( void ): mixed
-    Summoner::matchlist( void ): mixed
-    Summoner::masteryScore( void ): mixed
-    Summoner::masteries( void ): mixed
-    Summoner::liveGame( void ): mixed
-    Summoner::code( void ): mixed
-    Collection::__construct( any $stack ): void
+    public Summoner::getIconLink( any $provider = ddragon ): string
+    public Summoner::rankedPositions( void ): mixed
+    public Summoner::matchlist( void ): mixed
+    public Summoner::masteryScore( void ): mixed
+    public Summoner::masteries( void ): mixed
+    public Summoner::liveGame( void ): mixed
+    public Summoner::code( void ): mixed
 
-    Collection::setRegion( any $region ): void
-    Collection::put( any $key, any $value ): $this
-    Collection::all( void ): array
-    Collection::merge( any $stack ): Collection
-    Collection::json( void ): false|string
-    Collection::exists( any $key ): bool
-    Collection::each( Closure $closure ): $this
-    Collection::filter( Closure $closure ): array
-    Collection::keys( void ): array
-    Collection::map( Closure $closure ): array
-    Collection::count( any $recursive = 0 ): int
-    Collection::offsetGet( any $offset ): mixed|null
-    Collection::offsetSet( any $offset, any $value ): void
-    Collection::offsetUnset( any $offset ): void
-    Collection::offsetExists( any $offset ): bool
-    Collection::getIterator( void ): ArrayIterator|\Traversable
-    Collection::serialize( void ): string
-    Collection::unserialize( any $serialized ): mixed|void
-    Collection::__get( any $key ): mixed|null
 }
 ```
 
@@ -45,5 +25,33 @@ Summoner extends Collection {
 
 # Methods
 
-This class does not have any class methods.
+| Method | Parameters | Return Value | Description |
+|--------|------------|--------------|-------------|
+| getIconLink  | asdf | string | Get the current summoner icon link |
+| rankedPositions  | asdf | mixed | Get the ranked positions for summoner |
+| matchlist  | asdf | mixed | Get the matchlist for summoner |
+| masteryScore  | asdf | mixed | Get the total mastery score for summoner |
+| masteries  | asdf | mixed | Get all masteries for summoner |
+| liveGame  | asdf | mixed | Get the live game for summoner |
+| code  | asdf | mixed | Get the set third-party-code for summoner |
+| __construct  | asdf | void | Create a new Collection |
+| setRegion  | asdf | void | Set request origin region |
+| put  | asdf | $this | Adds a key and value pair into collection |
+| all  | asdf | array | Gets all the items |
+| merge  | asdf | Collection | Merges two stacks |
+| json  | asdf | false|string | Json encodes the stack |
+| exists  | asdf | bool | Performs array_key_exists on collection |
+| each  | asdf | $this | Runs a foreach on collection calling Closure each time |
+| filter  | asdf | array | Performs an array_filter on collection |
+| keys  | asdf | array | Get array keys for collection |
+| map  | asdf | array | Performs an array_map on collection |
+| count  | asdf | int | Count of items in array |
+| offsetGet  | asdf | mixed|null | ArrayAccess implementation |
+| offsetSet  | asdf | void | ArrayAccess implementation |
+| offsetUnset  | asdf | void | ArrayAccess implementation |
+| offsetExists  | asdf | bool | ArrayAccess implementation |
+| getIterator  | asdf | ArrayIterator|\Traversable | ArrayIterator implementation |
+| serialize  | asdf | string | Serializes the stack |
+| unserialize  | asdf | mixed|void | Unserialize a stack |
+| __get  | asdf | mixed|null |  |
 

@@ -7,30 +7,10 @@ Collection extension for [LeaguePositionList](//google.com).
 ```php
 LeaguePositionList extends Collection {
 
-    LeaguePositionList::solo( void ): LeaguePosition
-    LeaguePositionList::treeline( void ): LeaguePosition
-    LeaguePositionList::flex( void ): LeaguePosition
-    Collection::__construct( any $stack ): void
+    public LeaguePositionList::solo( void ): LeaguePosition
+    public LeaguePositionList::treeline( void ): LeaguePosition
+    public LeaguePositionList::flex( void ): LeaguePosition
 
-    Collection::setRegion( any $region ): void
-    Collection::put( any $key, any $value ): $this
-    Collection::all( void ): array
-    Collection::merge( any $stack ): Collection
-    Collection::json( void ): false|string
-    Collection::exists( any $key ): bool
-    Collection::each( Closure $closure ): $this
-    Collection::filter( Closure $closure ): array
-    Collection::keys( void ): array
-    Collection::map( Closure $closure ): array
-    Collection::count( any $recursive = 0 ): int
-    Collection::offsetGet( any $offset ): mixed|null
-    Collection::offsetSet( any $offset, any $value ): void
-    Collection::offsetUnset( any $offset ): void
-    Collection::offsetExists( any $offset ): bool
-    Collection::getIterator( void ): ArrayIterator|\Traversable
-    Collection::serialize( void ): string
-    Collection::unserialize( any $serialized ): mixed|void
-    Collection::__get( any $key ): mixed|null
 }
 ```
 
@@ -41,5 +21,29 @@ LeaguePositionList extends Collection {
 
 # Methods
 
-This class does not have any class methods.
+| Method | Parameters | Return Value | Description |
+|--------|------------|--------------|-------------|
+| solo  | asdf | LeaguePosition | Get the SoloQ LeaguePosition |
+| treeline  | asdf | LeaguePosition | Get the 3v3 LeaguePosition |
+| flex  | asdf | LeaguePosition | Get the 5v5 LeaguePosition |
+| __construct  | asdf | void | Create a new Collection |
+| setRegion  | asdf | void | Set request origin region |
+| put  | asdf | $this | Adds a key and value pair into collection |
+| all  | asdf | array | Gets all the items |
+| merge  | asdf | Collection | Merges two stacks |
+| json  | asdf | false|string | Json encodes the stack |
+| exists  | asdf | bool | Performs array_key_exists on collection |
+| each  | asdf | $this | Runs a foreach on collection calling Closure each time |
+| filter  | asdf | array | Performs an array_filter on collection |
+| keys  | asdf | array | Get array keys for collection |
+| map  | asdf | array | Performs an array_map on collection |
+| count  | asdf | int | Count of items in array |
+| offsetGet  | asdf | mixed|null | ArrayAccess implementation |
+| offsetSet  | asdf | void | ArrayAccess implementation |
+| offsetUnset  | asdf | void | ArrayAccess implementation |
+| offsetExists  | asdf | bool | ArrayAccess implementation |
+| getIterator  | asdf | ArrayIterator|\Traversable | ArrayIterator implementation |
+| serialize  | asdf | string | Serializes the stack |
+| unserialize  | asdf | mixed|void | Unserialize a stack |
+| __get  | asdf | mixed|null |  |
 
