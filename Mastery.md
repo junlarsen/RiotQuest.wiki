@@ -4,6 +4,7 @@ Collection extension for [Mastery](https://developer.riotgames.com/api-methods/#
 
 # Class Synopsis
 
+
 ```php
 Mastery extends Collection {
 

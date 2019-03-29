@@ -4,6 +4,7 @@ Collection extension for [ParticipantTimeline](https://developer.riotgames.com/a
 
 # Class Synopsis
 
+
 ```php
 ParticipantTimeline extends Collection {
 

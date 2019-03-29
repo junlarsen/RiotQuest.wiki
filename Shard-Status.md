@@ -4,6 +4,7 @@ Collection extension for [ShardStatus](https://developer.riotgames.com/api-metho
 
 # Class Synopsis
 
+
 ```php
 ShardStatus extends Collection {
 

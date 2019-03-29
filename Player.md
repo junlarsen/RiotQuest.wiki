@@ -4,6 +4,7 @@ Collection extension for [Player](https://developer.riotgames.com/api-methods/#m
 
 # Class Synopsis
 
+
 ```php
 Player extends Collection {
 

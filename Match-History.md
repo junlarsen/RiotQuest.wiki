@@ -4,6 +4,7 @@ Collection extension for [MatchHistory](https://developer.riotgames.com/api-meth
 
 # Class Synopsis
 
+
 ```php
 MatchHistory extends Collection {
 
@@ -15,13 +16,13 @@ MatchHistory extends Collection {
 
     public endIndex: int
 
-    public MatchHistory::findMatch( any $id ): bool
+    public MatchHistory::getMatch( any $id ): bool
 
-    public MatchHistory::whereQueue( any $id ): array
+    public MatchHistory::getWhereQueue( any $id ): array
 
-    public MatchHistory::whereChampion( any $id ): array
+    public MatchHistory::getWhereChampion( any $id ): array
 
-    public MatchHistory::whereSeason( any $id ): array
+    public MatchHistory::getWhereSeason( any $id ): array
 
 }
 ```
@@ -38,10 +39,10 @@ MatchHistory extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `findMatch`  | `any $id` | `bool` | Checks if given match is in this list |
-| `whereQueue`  | `any $id` | `array` | Pulls all matches where Queue is given id |
-| `whereChampion`  | `any $id` | `array` | Pulls all matches where Champion is given id |
-| `whereSeason`  | `any $id` | `array` | Pulls all matches where Season is given id |
+| `getMatch`  | `any $id` | `bool` | Checks if given match is in this list |
+| `getWhereQueue`  | `any $id` | `array` | Pulls all matches where Queue is given id |
+| `getWhereChampion`  | `any $id` | `array` | Pulls all matches where Champion is given id |
+| `getWhereSeason`  | `any $id` | `array` | Pulls all matches where Season is given id |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

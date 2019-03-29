@@ -4,6 +4,7 @@ Collection extension for [Collection](https://github.com/supergrecko/RiotQuest/w
 
 # Class Synopsis
 
+
 ```php
 Collection extends Collection {
 

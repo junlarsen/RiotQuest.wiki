@@ -4,6 +4,7 @@ Collection extension for [FeaturedGames](https://developer.riotgames.com/api-met
 
 # Class Synopsis
 
+
 ```php
 FeaturedGames extends Collection {
 

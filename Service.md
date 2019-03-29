@@ -4,6 +4,7 @@ Collection extension for [Service](https://developer.riotgames.com/api-methods/#
 
 # Class Synopsis
 
+
 ```php
 Service extends Collection {
 

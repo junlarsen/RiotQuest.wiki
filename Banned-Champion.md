@@ -4,6 +4,7 @@ Collection extension for [BannedChampion](https://developer.riotgames.com/api-me
 
 # Class Synopsis
 
+
 ```php
 BannedChampion extends Collection {
 

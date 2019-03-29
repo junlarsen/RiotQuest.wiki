@@ -1,6 +1,4 @@
-# Getting Started
-
-Getting started with LeagueRequest is extremely simple. Have a look at this example.
+Getting started with RiotQuest is extremely simple. Have a look at this example.
 
 ```php
 <?php

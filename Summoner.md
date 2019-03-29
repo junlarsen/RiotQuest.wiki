@@ -4,6 +4,7 @@ Collection extension for [Summoner](https://developer.riotgames.com/api-methods/
 
 # Class Synopsis
 
+
 ```php
 Summoner extends Collection {
 
@@ -23,17 +24,17 @@ Summoner extends Collection {
 
     public Summoner::getIconLink( any $provider = ddragon ): string
 
-    public Summoner::rankedPositions( void ): mixed
+    public Summoner::getRanked( void ): LeaguePositionList
 
-    public Summoner::matchlist( void ): mixed
+    public Summoner::getMatchlist( void ): MatchHistory
 
-    public Summoner::masteryScore( void ): mixed
+    public Summoner::getMasteryScore( void ): int
 
-    public Summoner::masteries( void ): mixed
+    public Summoner::getMasteryList( void ): ChampionMasteryList
 
-    public Summoner::liveGame( void ): mixed
+    public Summoner::getCurrentGame( void ): CurrentGameInfo
 
-    public Summoner::code( void ): mixed
+    public Summoner::getExternalCode( void ): string
 
 }
 ```
@@ -54,12 +55,12 @@ Summoner extends Collection {
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
 | `getIconLink`  | `any $provider = ddragon` | `string` | Get the current summoner icon link |
-| `rankedPositions`  | ` void ` | `mixed` | Get the ranked positions for summoner |
-| `matchlist`  | ` void ` | `mixed` | Get the matchlist for summoner |
-| `masteryScore`  | ` void ` | `mixed` | Get the total mastery score for summoner |
-| `masteries`  | ` void ` | `mixed` | Get all masteries for summoner |
-| `liveGame`  | ` void ` | `mixed` | Get the live game for summoner |
-| `code`  | ` void ` | `mixed` | Get the set third-party-code for summoner |
+| `getRanked`  | ` void ` | `LeaguePositionList` | Get the ranked positions for summoner |
+| `getMatchlist`  | ` void ` | `MatchHistory` | Get the matchlist for summoner |
+| `getMasteryScore`  | ` void ` | `int` | Get the total mastery score for summoner |
+| `getMasteryList`  | ` void ` | `ChampionMasteryList` | Get all masteries for summoner |
+| `getCurrentGame`  | ` void ` | `CurrentGameInfo` | Get the live game for summoner |
+| `getExternalCode`  | ` void ` | `string` | Get the set third-party-code for summoner |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

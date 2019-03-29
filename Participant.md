@@ -4,6 +4,7 @@ Collection extension for [Participant](https://developer.riotgames.com/api-metho
 
 # Class Synopsis
 
+
 ```php
 Participant extends Collection {
 

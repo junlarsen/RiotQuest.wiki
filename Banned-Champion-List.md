@@ -4,8 +4,14 @@ Collection extension for [BannedChampionList](https://developer.riotgames.com/ap
 
 # Class Synopsis
 
+This is a List Collection. RiotQuest uses list objects over native arrays that way we can append functions to them.
+
+Lists work just like regular arrays, but in addition you can append methods to them.
+
 ```php
 BannedChampionList extends Collection {
+
+    public BannedChampionList::getListIds( void ): array
 
 }
 ```
@@ -18,6 +24,7 @@ BannedChampionList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getListIds`  | ` void ` | `array` | Get the list of banned Champions in this list |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

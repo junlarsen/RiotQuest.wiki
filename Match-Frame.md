@@ -4,6 +4,7 @@ Collection extension for [MatchFrame](https://developer.riotgames.com/api-method
 
 # Class Synopsis
 
+
 ```php
 MatchFrame extends Collection {
 

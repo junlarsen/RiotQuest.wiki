@@ -1,6 +1,4 @@
-# Creating the Client
-
-Before you can request data from the API you'll need to insert your API keys into the app. This can be done in two ways. Manually or using [environment loading](Environment).
+Before you can request data from the API you'll need to insert your API keys into the app. This can be done in two ways. Manually or using the environment variables.
 
 The cool thing about the Client is that you only need to initialize it once. This is done at load using the environment loader, or whenever you decide to with the manual loader.
 

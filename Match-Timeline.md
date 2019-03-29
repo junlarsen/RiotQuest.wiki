@@ -4,6 +4,7 @@ Collection extension for [MatchTimeline](https://developer.riotgames.com/api-met
 
 # Class Synopsis
 
+
 ```php
 MatchTimeline extends Collection {
 

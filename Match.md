@@ -4,6 +4,7 @@ Collection extension for [Match](https://developer.riotgames.com/api-methods/#ma
 
 # Class Synopsis
 
+
 ```php
 Match extends Collection {
 
@@ -33,6 +34,8 @@ Match extends Collection {
 
     public gameCreation: double
 
+    public Match::getTimeline( void ): MatchTimeline
+
 }
 ```
 
@@ -57,6 +60,7 @@ Match extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getTimeline`  | ` void ` | `MatchTimeline` | Gets the timeline for this match |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

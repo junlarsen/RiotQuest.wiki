@@ -4,6 +4,7 @@ Collection extension for [Rune](https://developer.riotgames.com/api-methods/#mat
 
 # Class Synopsis
 
+
 ```php
 Rune extends Collection {
 

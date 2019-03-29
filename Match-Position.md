@@ -4,6 +4,7 @@ Collection extension for [MatchPosition](https://developer.riotgames.com/api-met
 
 # Class Synopsis
 
+
 ```php
 MatchPosition extends Collection {
 

@@ -4,6 +4,7 @@ Collection extension for [ChampionInfo](https://developer.riotgames.com/api-meth
 
 # Class Synopsis
 
+
 ```php
 ChampionInfo extends Collection {
 

@@ -4,6 +4,7 @@ Collection extension for [LeaguePosition](https://developer.riotgames.com/api-me
 
 # Class Synopsis
 
+
 ```php
 LeaguePosition extends Collection {
 
@@ -39,11 +40,11 @@ LeaguePosition extends Collection {
 
     public leaguePoints: int
 
-    public LeaguePosition::winrate( void ): void
+    public LeaguePosition::getWinrate( void ): float|int
 
-    public LeaguePosition::name( void ): void
+    public LeaguePosition::getLeagueName( void ): string
 
-    public LeaguePosition::games( void ): void
+    public LeaguePosition::getGamesPlayed( void ): mixed
 
 }
 ```
@@ -72,9 +73,9 @@ LeaguePosition extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `winrate`  | ` void ` | `void` |  |
-| `name`  | ` void ` | `void` |  |
-| `games`  | ` void ` | `void` |  |
+| `getWinrate`  | ` void ` | `float,int` | Get the winrate for this player |
+| `getLeagueName`  | ` void ` | `string` | Get the league string (eg. BRONZE I 76 LP) |
+| `getGamesPlayed`  | ` void ` | `mixed` | Get amount of games played |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

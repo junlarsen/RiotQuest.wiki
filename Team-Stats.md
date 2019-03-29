@@ -4,6 +4,7 @@ Collection extension for [TeamStats](https://developer.riotgames.com/api-methods
 
 # Class Synopsis
 
+
 ```php
 TeamStats extends Collection {
 

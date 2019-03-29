@@ -4,6 +4,7 @@ Collection extension for [CurrentGameInfo](https://developer.riotgames.com/api-m
 
 # Class Synopsis
 
+
 ```php
 CurrentGameInfo extends Collection {
 

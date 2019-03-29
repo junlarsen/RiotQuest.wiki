@@ -4,14 +4,18 @@ Collection extension for [LeaguePositionList](https://developer.riotgames.com/ap
 
 # Class Synopsis
 
+This is a List Collection. RiotQuest uses list objects over native arrays that way we can append functions to them.
+
+Lists work just like regular arrays, but in addition you can append methods to them.
+
 ```php
 LeaguePositionList extends Collection {
 
-    public LeaguePositionList::solo( void ): LeaguePosition
+    public LeaguePositionList::getSoloQueue( void ): LeaguePosition
 
-    public LeaguePositionList::treeline( void ): LeaguePosition
+    public LeaguePositionList::getFlexTreeline( void ): LeaguePosition
 
-    public LeaguePositionList::flex( void ): LeaguePosition
+    public LeaguePositionList::getFlexRift( void ): LeaguePosition
 
 }
 ```
@@ -24,9 +28,9 @@ LeaguePositionList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `solo`  | ` void ` | `LeaguePosition` | Get the SoloQ LeaguePosition |
-| `treeline`  | ` void ` | `LeaguePosition` | Get the 3v3 LeaguePosition |
-| `flex`  | ` void ` | `LeaguePosition` | Get the 5v5 LeaguePosition |
+| `getSoloQueue`  | ` void ` | `LeaguePosition` | Get the SoloQ LeaguePosition |
+| `getFlexTreeline`  | ` void ` | `LeaguePosition` | Get the 3v3 LeaguePosition |
+| `getFlexRift`  | ` void ` | `LeaguePosition` | Get the 5v5 LeaguePosition |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

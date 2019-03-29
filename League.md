@@ -4,6 +4,7 @@ Collection extension for [League](https://developer.riotgames.com/api-methods/#l
 
 # Class Synopsis
 
+
 ```php
 League extends Collection {
 

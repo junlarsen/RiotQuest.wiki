@@ -4,6 +4,10 @@ Collection extension for [ParticipantIdentityList](https://developer.riotgames.c
 
 # Class Synopsis
 
+This is a List Collection. RiotQuest uses list objects over native arrays that way we can append functions to them.
+
+Lists work just like regular arrays, but in addition you can append methods to them.
+
 ```php
 ParticipantIdentityList extends Collection {
 

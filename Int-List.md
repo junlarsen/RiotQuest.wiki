@@ -4,12 +4,16 @@ Collection extension for [IntList](https://www.php.net/manual/en/language.types.
 
 # Class Synopsis
 
+This is a List Collection. RiotQuest uses list objects over native arrays that way we can append functions to them.
+
+Lists work just like regular arrays, but in addition you can append methods to them.
+
 ```php
 IntList extends Collection {
 
-    public IntList::avg( void ): float|int
+    public IntList::getAverage( void ): float|int
 
-    public IntList::sum( void ): float|int
+    public IntList::getSum( void ): float|int
 
 }
 ```
@@ -22,8 +26,8 @@ IntList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `avg`  | ` void ` | `float,int` | Returns average of list |
-| `sum`  | ` void ` | `float,int` | Returns sum of all items |
+| `getAverage`  | ` void ` | `float,int` | Returns average of list |
+| `getSum`  | ` void ` | `float,int` | Returns sum of all items |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

@@ -4,6 +4,7 @@ Collection extension for [CurrentGameParticipant](https://developer.riotgames.co
 
 # Class Synopsis
 
+
 ```php
 CurrentGameParticipant extends Collection {
 

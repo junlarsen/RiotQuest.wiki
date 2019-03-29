@@ -4,6 +4,7 @@ Collection extension for [MiniSeries](https://developer.riotgames.com/api-method
 
 # Class Synopsis
 
+
 ```php
 MiniSeries extends Collection {
 

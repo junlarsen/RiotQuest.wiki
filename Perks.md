@@ -4,6 +4,7 @@ Collection extension for [Perks](https://developer.riotgames.com/api-methods/#sp
 
 # Class Synopsis
 
+
 ```php
 Perks extends Collection {
 

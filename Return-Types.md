@@ -1,5 +1,3 @@
-# Return Types
-
 To make working with results a lot simpler RiotQuest returns a `RiotQuest\Components\Framework\Collections\Collection` object or an object which extends it. This object has a lot of helper functions which makes working with data a lot simpler.
 
 The class source can be located here: [src/RiotQuest/Framework/Collections/Collection.php](https://github.com/supergrecko/RiotQuest/blob/master/src/RiotQuest/Components/Framework/Collections/Collection.php)

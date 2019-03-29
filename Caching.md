@@ -1,5 +1,3 @@
-# Caching
-
 RiotQuest also automatically caches every successful request from the API.
 
 For RiotQuest to be able to cache items, you'll need a Cache Provider, which is compliant with [PSR-16](https://www.php-fig.org/psr/psr-16/). The package automatically requires `symfony/cache` so you don't need to find your own Cache Provider. You can make RiotQuest use your own CacheProvider, the only requirement to use your own CacheProvider is to have your Cache class implement `Psr\SimpleCache\CacheInterface` which you can find [here](https://github.com/php-fig/simple-cache/blob/master/src/CacheInterface.php).

@@ -4,6 +4,7 @@ Collection extension for [MatchReference](https://developer.riotgames.com/api-me
 
 # Class Synopsis
 
+
 ```php
 MatchReference extends Collection {
 

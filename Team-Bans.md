@@ -4,6 +4,7 @@ Collection extension for [TeamBans](https://developer.riotgames.com/api-methods/
 
 # Class Synopsis
 
+
 ```php
 TeamBans extends Collection {
 

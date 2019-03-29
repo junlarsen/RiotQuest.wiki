@@ -4,6 +4,7 @@ Collection extension for [ChampionMastery](https://developer.riotgames.com/api-m
 
 # Class Synopsis
 
+
 ```php
 ChampionMastery extends Collection {
 

@@ -4,6 +4,7 @@ Collection extension for [GameCustomizationObject](https://developer.riotgames.c
 
 # Class Synopsis
 
+
 ```php
 GameCustomizationObject extends Collection {
 

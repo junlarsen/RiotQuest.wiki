@@ -4,6 +4,7 @@ Collection extension for [Translation](https://developer.riotgames.com/api-metho
 
 # Class Synopsis
 
+
 ```php
 Translation extends Collection {
 

@@ -1,5 +1,3 @@
-# Sending the Request
-
 Now that your Client is configured and ready to go, we'll have a look at how to fetch data from the API.
 
 RiotQuest provides a simple interface to pull data from the API. Everything is done from the `RiotQuest\Client` class. Here's an example.
@@ -21,7 +19,7 @@ This will pull the summoner data from `RiotSchmick`'s account and put it inside 
 
 ## Schema
 
-Every single endpoint takes two arguments: `region` and `ttl`.
+Every single endpoint takes two arguments: `region` and `ttl`. `ttl` is optional and defaulted to 3600 seconds. ( 1 Hour )
 
 The region parameter is to define which region you're sending the request to and the ttl parameter is how long the item shall live inside the cache, in seconds.
 
@@ -108,3 +106,11 @@ The Third Party Code V4 endpoints are located under the `Client::code` methods.
 | Method | Arguments | Response Type | Description |
 |--------|-----------|---------------|-------------|
 | `Code::id()` | `string $id`: Encrypted Summoner ID | String | Get the summoners third party code. |
+
+# Responses
+
+Each of the above endpoints, with some exceptions return an object which extends `RiotQuest\Components\Framework\Collections\Collection`. Visit [Return Types](Return-Types) to learn more about collections.
+
+# Next Steps
+
+After sending your request you'll want to work with the response. [Moving onto "Handing the Response"](Handling-the-Response)

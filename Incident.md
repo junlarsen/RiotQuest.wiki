@@ -4,6 +4,7 @@ Collection extension for [Incident](https://developer.riotgames.com/api-methods/
 
 # Class Synopsis
 
+
 ```php
 Incident extends Collection {
 

@@ -4,6 +4,7 @@ Collection extension for [ParticipantIdentity](https://developer.riotgames.com/a
 
 # Class Synopsis
 
+
 ```php
 ParticipantIdentity extends Collection {
 

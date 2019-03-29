@@ -4,6 +4,7 @@ Collection extension for [Message](https://developer.riotgames.com/api-methods/#
 
 # Class Synopsis
 
+
 ```php
 Message extends Collection {
 

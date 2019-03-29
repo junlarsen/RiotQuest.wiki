@@ -4,6 +4,7 @@ Collection extension for [MatchEvent](https://developer.riotgames.com/api-method
 
 # Class Synopsis
 
+
 ```php
 MatchEvent extends Collection {
 

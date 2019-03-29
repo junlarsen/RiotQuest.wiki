@@ -4,6 +4,7 @@ Collection extension for [Observer](https://developer.riotgames.com/api-methods/
 
 # Class Synopsis
 
+
 ```php
 Observer extends Collection {
 

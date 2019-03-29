@@ -4,6 +4,7 @@ Collection extension for [MatchParticipantFrame](https://developer.riotgames.com
 
 # Class Synopsis
 
+
 ```php
 MatchParticipantFrame extends Collection {
 
