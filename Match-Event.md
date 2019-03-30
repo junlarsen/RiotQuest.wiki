@@ -61,28 +61,28 @@ MatchEvent extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `eventType` | `string` |  |
-| `towerType` | `string` |  |
-| `teamId` | `int` |  |
-| `ascendedType` | `string` |  |
-| `killerId` | `int` |  |
-| `levelUpType` | `string` |  |
-| `pointCaptured` | `string` |  |
-| `assistingParticipantIds` | `IntList` |  |
-| `wardType` | `string` |  |
-| `monsterType` | `string` |  |
-| `type` | `string` |  |
-| `skillSlot` | `int` |  |
-| `victimId` | `int` |  |
-| `timestamp` | `double` |  |
+| `eventType` | `string` |  Which type of event this was |
+| `towerType` | `string` |  If tower related event |
+| `teamId` | `int` |  Team which got this event |
+| `ascendedType` | `string` |  Ascension type if ascension |
+| `killerId` | `int` |  Killer participant ID |
+| `levelUpType` | `string` |  Level up type |
+| `pointCaptured` | `string` |  Ascension point ID which was captured |
+| `assistingParticipantIds` | `IntList` |  All other participants which took part of this event |
+| `wardType` | `string` |  Ward type |
+| `monsterType` | `string` |  Monster type |
+| `type` | `string` |  Event type |
+| `skillSlot` | `int` |  Skill slot used |
+| `victimId` | `int` |  If the event happened against another player |
+| `timestamp` | `double` |  Timestamp of event |
 | `afterId` | `int` |  |
-| `monsterSubType` | `string` |  |
-| `laneType` | `string` |  |
-| `itemId` | `int` |  |
-| `participantId` | `int` |  |
-| `buildingType` | `string` |  |
+| `monsterSubType` | `string` |  Monster sub type |
+| `laneType` | `string` |  Lane type |
+| `itemId` | `int` |  Item id |
+| `participantId` | `int` |  Participant which triggered this event |
+| `buildingType` | `string` |  Building type |
 | `creatorId` | `int` |  |
-| `position` | `MatchPosition` |  |
+| `position` | `MatchPosition` |  Location on map where event occurred |
 | `beforeId` | `int` |  |
 # Methods
 

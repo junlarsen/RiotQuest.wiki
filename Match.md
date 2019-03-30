@@ -43,19 +43,19 @@ Match extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `seasonId` | `int` |  |
-| `queueId` | `int` |  |
-| `gameId` | `double` |  |
-| `participantIdentities` | `ParticipantIdentityList` |  |
-| `gameVersion` | `string` |  |
-| `platformId` | `string` |  |
-| `gameMode` | `string` |  |
-| `mapId` | `int` |  |
-| `gameType` | `string` |  |
-| `teams` | `TeamStatsList` |  |
-| `participants` | `MatchParticipantList` |  |
-| `gameDuration` | `double` |  |
-| `gameCreation` | `double` |  |
+| `seasonId` | `int` |  Season ID the game was played on |
+| `queueId` | `int` |  Queue game was played on |
+| `gameId` | `double` |  Game ID of game |
+| `participantIdentities` | `ParticipantIdentityList` |  List of participants in this game |
+| `gameVersion` | `string` |  Game version game was played on |
+| `platformId` | `string` |  Region game was played on |
+| `gameMode` | `string` |  Game mode of game |
+| `mapId` | `int` |  Which map the game was played on |
+| `gameType` | `string` |  Which type of game this was |
+| `teams` | `TeamStatsList` |  List of team stats |
+| `participants` | `MatchParticipantList` |  List of player stats |
+| `gameDuration` | `double` |  Game duration in ms |
+| `gameCreation` | `double` |  Game creation in UNIX timestamp |
 # Methods
 
 | Method | Parameters | Return Value | Description |

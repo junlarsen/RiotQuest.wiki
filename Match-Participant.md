@@ -35,16 +35,16 @@ MatchParticipant extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `stats` | `ParticipantStats` |  |
-| `participantId` | `int` |  |
-| `runes` | `RuneList` |  |
+| `stats` | `ParticipantStats` |  Stats for participant |
+| `participantId` | `int` |  ID of player |
+| `runes` | `RuneList` |  Old runes list |
 | `timeline` | `ParticipantTimeline` |  |
-| `teamId` | `int` |  |
-| `spell1Id` | `int` |  |
-| `spell2Id` | `int` |  |
-| `masteries` | `MasteryList` |  |
-| `highestAchievedSeasonTier` | `string` |  |
-| `championId` | `int` |  |
+| `teamId` | `int` |  Team of player |
+| `spell1Id` | `int` |  Left summoner spell ID |
+| `spell2Id` | `int` |  Right summoner spell ID |
+| `masteries` | `MasteryList` |  Old masteries list |
+| `highestAchievedSeasonTier` | `string` |  Highest tier achieved this season |
+| `championId` | `int` |  Champion ID of player |
 # Methods
 
 | Method | Parameters | Return Value | Description |

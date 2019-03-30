@@ -31,10 +31,10 @@ MatchHistory extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `matches` | `MatchReferenceList` |  |
-| `totalGames` | `int` |  |
-| `startIndex` | `int` |  |
-| `endIndex` | `int` |  |
+| `matches` | `MatchReferenceList` |  Match reference list |
+| `totalGames` | `int` |  Total amount of games  |
+| `startIndex` | `int` |  Start index in match list |
+| `endIndex` | `int` |  End index in match list |
 # Methods
 
 | Method | Parameters | Return Value | Description |

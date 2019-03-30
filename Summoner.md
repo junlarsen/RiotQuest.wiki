@@ -22,7 +22,7 @@ Summoner extends Collection {
 
     public summonerLevel: int
 
-    public Summoner::getIconLink( any $provider = ddragon ): string
+    public Summoner::getIconLink( void ): string
 
     public Summoner::getRanked( void ): LeaguePositionList
 
@@ -54,7 +54,7 @@ Summoner extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `getIconLink`  | `any $provider = ddragon` | `string` | Get the current summoner icon link |
+| `getIconLink`  | ` void ` | `string` | Get the current summoner icon link |
 | `getRanked`  | ` void ` | `LeaguePositionList` | Get the ranked positions for summoner |
 | `getMatchlist`  | ` void ` | `MatchHistory` | Get the matchlist for summoner |
 | `getMasteryScore`  | ` void ` | `int` | Get the total mastery score for summoner |

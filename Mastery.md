@@ -19,8 +19,8 @@ Mastery extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `masteryId` | `int` |  |
-| `rank` | `int` |  |
+| `masteryId` | `int` |  The mastery  |
+| `rank` | `int` |  Which tier it has been leveled to  |
 # Methods
 
 | Method | Parameters | Return Value | Description |
