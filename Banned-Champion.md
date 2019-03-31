@@ -14,6 +14,10 @@ BannedChampion extends Collection {
 
     public teamId: double
 
+    public BannedChampion::getChampionIcon( void ): string
+
+    public BannedChampion::getTeamName( void ): string
+
 }
 ```
 
@@ -28,6 +32,8 @@ BannedChampion extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getChampionIcon`  | ` void ` | `string` | Get champion icon for banned champion |
+| `getTeamName`  | ` void ` | `string` | Get team name ( BLUE or RED ) |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

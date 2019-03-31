@@ -19,8 +19,8 @@ TeamBans extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `pickTurn` | `int` |  |
-| `championId` | `int` |  |
+| `pickTurn` | `int` |  Which turn this ban was made |
+| `championId` | `int` |  ID of champion who was banned |
 # Methods
 
 | Method | Parameters | Return Value | Description |

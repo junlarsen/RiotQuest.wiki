@@ -12,6 +12,8 @@ FeaturedGames extends Collection {
 
     public gameList: FeaturedGameInfoList
 
+    public FeaturedGames::getGameIds( void ): array
+
 }
 ```
 
@@ -25,6 +27,7 @@ FeaturedGames extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getGameIds`  | ` void ` | `array` | Get game IDs |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

@@ -35,16 +35,16 @@ ParticipantTimeline extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `lane` | `string` |  |
-| `participantId` | `int` |  |
-| `csDiffPerMinDeltas` | `IntList` |  |
-| `goldPerMinDeltas` | `IntList` |  |
-| `xpDiffPerMinDeltas` | `IntList` |  |
-| `creepsPerMinDeltas` | `IntList` |  |
-| `xpPerMinDeltas` | `IntList` |  |
-| `role` | `string` |  |
-| `damageTakenDiffPerMinDeltas` | `IntList` |  |
-| `damageTakenPerMinDeltas` | `IntList` |  |
+| `lane` | `string` |  Which lane player was in |
+| `participantId` | `int` |  Participant ID of player |
+| `csDiffPerMinDeltas` | `IntList` |  List of cs per minute differences |
+| `goldPerMinDeltas` | `IntList` |  List of gold per minute |
+| `xpDiffPerMinDeltas` | `IntList` |  List of xp diff per minute differences |
+| `creepsPerMinDeltas` | `IntList` |  List of jungle creeps per minute |
+| `xpPerMinDeltas` | `IntList` |  List of xp per minute |
+| `role` | `string` |  Role player was in |
+| `damageTakenDiffPerMinDeltas` | `IntList` |  Damage taken per minute differences |
+| `damageTakenPerMinDeltas` | `IntList` |  Damage taken mer minute |
 # Methods
 
 | Method | Parameters | Return Value | Description |

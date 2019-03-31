@@ -23,10 +23,10 @@ Service extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `status` | `string` |  |
-| `incidents` | `IncidentList` |  |
-| `name` | `string` |  |
-| `slug` | `string` |  |
+| `status` | `string` |  Status of service |
+| `incidents` | `IncidentList` |  List of incidents |
+| `name` | `string` |  Name of service |
+| `slug` | `string` |  Slug name for service |
 # Methods
 
 | Method | Parameters | Return Value | Description |

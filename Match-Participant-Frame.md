@@ -35,16 +35,16 @@ MatchParticipantFrame extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `totalGold` | `int` |  |
-| `teamScore` | `int` |  |
-| `participantId` | `int` |  |
-| `level` | `int` |  |
-| `currentGold` | `int` |  |
-| `minionsKilled` | `int` |  |
-| `dominionScore` | `int` |  |
-| `position` | `MatchPosition` |  |
-| `xp` | `int` |  |
-| `jungleMinionsKilled` | `int` |  |
+| `totalGold` | `int` |  Amount of gold player has at this time |
+| `teamScore` | `int` |  Team score  |
+| `participantId` | `int` |  Participant ID for player |
+| `level` | `int` |  Ingame level at this time  |
+| `currentGold` | `int` |  How much gold the player has |
+| `minionsKilled` | `int` |  How many minions killed |
+| `dominionScore` | `int` |  Individual dominion score |
+| `position` | `MatchPosition` |  Location on map |
+| `xp` | `int` |  Total experience gained |
+| `jungleMinionsKilled` | `int` |  Jungle creeps killed |
 # Methods
 
 | Method | Parameters | Return Value | Description |

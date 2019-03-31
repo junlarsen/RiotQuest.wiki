@@ -18,6 +18,8 @@ League extends Collection {
 
     public name: string
 
+    public League::getPlayerWhereId( any $id ): LeagueItem
+
 }
 ```
 
@@ -34,6 +36,7 @@ League extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getPlayerWhereId`  | `any $id` | `LeagueItem` | Get player in league where summoner ID is equal to given ID |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

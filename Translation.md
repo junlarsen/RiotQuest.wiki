@@ -21,9 +21,9 @@ Translation extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `locale` | `string` |  |
-| `content` | `string` |  |
-| `heading` | `string` |  |
+| `locale` | `string` |  Language translated to |
+| `content` | `string` |  Message |
+| `heading` | `string` |  Title |
 # Methods
 
 | Method | Parameters | Return Value | Description |

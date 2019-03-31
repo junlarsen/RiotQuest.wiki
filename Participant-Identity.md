@@ -19,8 +19,8 @@ ParticipantIdentity extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `player` | `Player` |  |
-| `participantId` | `int` |  |
+| `player` | `Player` |  Player information |
+| `participantId` | `int` |  Participant ID |
 # Methods
 
 | Method | Parameters | Return Value | Description |

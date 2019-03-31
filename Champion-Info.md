@@ -14,6 +14,8 @@ ChampionInfo extends Collection {
 
     public maxNewPlayerLevel: int
 
+    public ChampionInfo::getCombinedList( void ): Collection
+
 }
 ```
 
@@ -28,6 +30,7 @@ ChampionInfo extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getCombinedList`  | ` void ` | `Collection` | Get a collection of combined lists |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

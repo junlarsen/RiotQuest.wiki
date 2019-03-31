@@ -237,56 +237,56 @@ ParticipantStats extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `firstBloodAssist` | `boolean` |  |
-| `visionScore` | `double` |  |
+| `firstBloodAssist` | `boolean` |  Did user take part in the first blood |
+| `visionScore` | `double` |  Vision score for player that game |
 | `magicDamageDealtToChampions` | `double` |  |
-| `damageDealtToObjectives` | `double` |  |
-| `totalTimeCrowdControlDealt` | `int` |  |
-| `longestTimeSpentLiving` | `int` |  |
+| `damageDealtToObjectives` | `double` |  Damage dealt to large monsters |
+| `totalTimeCrowdControlDealt` | `int` |  Crowd control dealt |
+| `longestTimeSpentLiving` | `int` |  Longest time alive |
 | `nodeNeutralizeAssist` | `int` |  |
 | `totalScoreRank` | `int` |  |
-| `neutralMinionsKilled` | `int` |  |
+| `neutralMinionsKilled` | `int` |  Jungle monsters killed |
 | `damageDealtToTurrets` | `double` |  |
 | `physicalDamageDealtToChampions` | `double` |  |
 | `nodeCapture` | `int` |  |
 | `totalUnitsHealed` | `int` |  |
-| `wardsKilled` | `int` |  |
+| `wardsKilled` | `int` |  Amount of wards of any type killed |
 | `largestCriticalStrike` | `int` |  |
 | `largestKillingSpree` | `int` |  |
 | `teamObjective` | `int` |  |
 | `magicDamageDealt` | `double` |  |
-| `neutralMinionsKilledTeamJungle` | `double` |  |
-| `damageSelfMitigated` | `double` |  |
+| `neutralMinionsKilledTeamJungle` | `double` |  Jungle monsters killed in own jungle |
+| `damageSelfMitigated` | `double` |  Self mitigated damage  |
 | `firstInhibitorKill` | `boolean` |  |
 | `trueDamageTaken` | `double` |  |
 | `nodeNeutralize` | `int` |  |
 | `combatPlayerScore` | `int` |  |
-| `perkPrimaryStyle` | `int` |  |
+| `perkPrimaryStyle` | `int` |  Primary rune path |
 | `goldSpent` | `int` |  |
 | `trueDamageDealt` | `double` |  |
-| `participantId` | `int` |  |
+| `participantId` | `int` |  Participant ID |
 | `totalDamageTaken` | `double` |  |
 | `physicalDamageDealt` | `double` |  |
-| `sightWardsBoughtInGame` | `int` |  |
+| `sightWardsBoughtInGame` | `int` |  Control wards bought |
 | `totalDamageDealtToChampions` | `double` |  |
 | `physicalDamageTaken` | `double` |  |
 | `magicalDamageTaken` | `double` |  |
 | `totalPlayerScore` | `int` |  |
-| `win` | `boolean` |  |
+| `win` | `boolean` |  Did player win |
 | `objectivePlayerScore` | `int` |  |
 | `totalDamageDealt` | `double` |  |
-| `neutralMinionsKilledEnemyJungle` | `int` |  |
-| `wardsPlaced` | `int` |  |
-| `perkSubStyle` | `int` |  |
-| `turretKills` | `int` |  |
+| `neutralMinionsKilledEnemyJungle` | `int` |  Jungle monsters killed in enemy jungle |
+| `wardsPlaced` | `int` |  Amount of wards placed of any type |
+| `perkSubStyle` | `int` |  Secondary rune path |
+| `turretKills` | `int` |  Last hits on towers |
 | `firstBloodKill` | `boolean` |  |
 | `trueDamageDealtToChampions` | `double` |  |
 | `goldEarned` | `int` |  |
 | `killingSprees` | `int` |  |
-| `altarsCaptured` | `int` |  |
+| `altarsCaptured` | `int` |  Treeline altars captured |
 | `firstTowerAssist` | `boolean` |  |
 | `firstTowerKill` | `boolean` |  |
-| `champLevel` | `int` |  |
+| `champLevel` | `int` |  End of game level |
 | `nodeCaptureAssist` | `int` |  |
 | `inhibitorKills` | `int` |  |
 | `firstInhibitorAssist` | `boolean` |  |
@@ -303,42 +303,42 @@ ParticipantStats extends Collection {
 | `largestMultiKill` | `int` |  |
 | `assists` | `int` |  |
 | `deaths` | `int` |  |
-| `unrealKills` | `int` |  |
-| `item0` | `int` |  |
-| `item1` | `int` |  |
-| `item2` | `int` |  |
-| `item3` | `int` |  |
-| `item4` | `int` |  |
-| `item5` | `int` |  |
-| `item6` | `int` |  |
-| `perk0` | `int` |  |
-| `perk1` | `int` |  |
-| `perk2` | `int` |  |
-| `perk3` | `int` |  |
-| `perk4` | `int` |  |
-| `perk5` | `int` |  |
-| `statPerk0` | `int` |  |
-| `statPerk1` | `int` |  |
-| `statPerk2` | `int` |  |
-| `perk0Var1` | `int` |  |
+| `unrealKills` | `int` |  Hexakills in Hexakill gamemode |
+| `item0` | `int` |  Top left item |
+| `item1` | `int` |  Top middle item |
+| `item2` | `int` |  Top right item |
+| `item3` | `int` |  Bottom left item |
+| `item4` | `int` |  Bottom middle item |
+| `item5` | `int` |  Bottom right item |
+| `item6` | `int` |  Sight ward |
+| `perk0` | `int` |  Keystone |
+| `perk1` | `int` |  Primary path  |
+| `perk2` | `int` |  Primary path  |
+| `perk3` | `int` |  Primary path  |
+| `perk4` | `int` |  Secondary path  |
+| `perk5` | `int` |  Secondary path  |
+| `statPerk0` | `int` |  Top row stat |
+| `statPerk1` | `int` |  Middle row stat |
+| `statPerk2` | `int` |  Bottom row stat |
+| `perk0Var1` | `int` |  Keystone |
 | `perk0Var2` | `int` |  |
 | `perk0Var3` | `int` |  |
-| `perk1Var1` | `int` |  |
+| `perk1Var1` | `int` |  Primary path  |
 | `perk1Var2` | `int` |  |
 | `perk1Var3` | `int` |  |
-| `perk2Var1` | `int` |  |
+| `perk2Var1` | `int` |  Primary path  |
 | `perk2Var2` | `int` |  |
 | `perk2Var3` | `int` |  |
-| `perk3Var1` | `int` |  |
+| `perk3Var1` | `int` |  Primary path  |
 | `perk3Var2` | `int` |  |
 | `perk3Var3` | `int` |  |
-| `perk4Var1` | `int` |  |
+| `perk4Var1` | `int` |  Secondary path  |
 | `perk4Var2` | `int` |  |
 | `perk4Var3` | `int` |  |
-| `perk5Var1` | `int` |  |
+| `perk5Var1` | `int` |  Secondary path  |
 | `perk5Var2` | `int` |  |
 | `perk5Var3` | `int` |  |
-| `playerScore0` | `int` |  |
+| `playerScore0` | `int` |  Dominion scores |
 | `playerScore1` | `int` |  |
 | `playerScore2` | `int` |  |
 | `playerScore3` | `int` |  |

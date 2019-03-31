@@ -19,8 +19,8 @@ MatchTimeline extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `frames` | `MatchFrameList` |  |
-| `frameInterval` | `double` |  |
+| `frames` | `MatchFrameList` |  Frames in the game |
+| `frameInterval` | `double` |  Interval between frames |
 # Methods
 
 | Method | Parameters | Return Value | Description |

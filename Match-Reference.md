@@ -33,14 +33,14 @@ MatchReference extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `lane` | `string` |  |
-| `gameId` | `double` |  |
-| `champion` | `int` |  |
-| `platformId` | `string` |  |
-| `season` | `int` |  |
-| `queue` | `int` |  |
-| `role` | `string` |  |
-| `timestamp` | `double` |  |
+| `lane` | `string` |  Which lane player player  |
+| `gameId` | `double` |  Game ID for game |
+| `champion` | `int` |  Champion which player played |
+| `platformId` | `string` |  Region game was played on |
+| `season` | `int` |  Season game was played in |
+| `queue` | `int` |  Queue game was played on |
+| `role` | `string` |  Role player player  |
+| `timestamp` | `double` |  UNIX timestamp for game end |
 # Methods
 
 | Method | Parameters | Return Value | Description |

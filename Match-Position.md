@@ -19,8 +19,8 @@ MatchPosition extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `y` | `int` |  |
-| `x` | `int` |  |
+| `y` | `int` |  Y |
+| `x` | `int` |  X |
 # Methods
 
 | Method | Parameters | Return Value | Description |

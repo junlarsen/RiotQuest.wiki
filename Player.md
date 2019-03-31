@@ -31,14 +31,14 @@ Player extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `currentPlatformId` | `string` |  |
-| `summonerName` | `string` |  |
-| `matchHistoryUri` | `string` |  |
-| `platformId` | `string` |  |
-| `currentAccountId` | `string` |  |
-| `profileIcon` | `int` |  |
-| `summonerId` | `string` |  |
-| `accountId` | `string` |  |
+| `currentPlatformId` | `string` |  The current region the summoner is on |
+| `summonerName` | `string` |  Summoner name of player |
+| `matchHistoryUri` | `string` |  Link to match history |
+| `platformId` | `string` |  The region the account was created on |
+| `currentAccountId` | `string` |  Current account ID |
+| `profileIcon` | `int` |  Summoner icon ID |
+| `summonerId` | `string` |  Current summoner Id |
+| `accountId` | `string` |  Original account ID |
 # Methods
 
 | Method | Parameters | Return Value | Description |

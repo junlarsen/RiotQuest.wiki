@@ -28,6 +28,14 @@ CurrentGameParticipant extends Collection {
 
     public summonerId: string
 
+    public CurrentGameParticipant::getChampionIcon( void ): string
+
+    public CurrentGameParticipant::getSummoner( void ): Summoner
+
+    public CurrentGameParticipant::getSummonerIcon( void ): string
+
+    public CurrentGameParticipant::getTeamName( void ): string
+
 }
 ```
 
@@ -49,6 +57,10 @@ CurrentGameParticipant extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getChampionIcon`  | ` void ` | `string` | Get champion icon |
+| `getSummoner`  | ` void ` | `Summoner` | Get summoner object |
+| `getSummonerIcon`  | ` void ` | `string` | Get summoner icon link |
+| `getTeamName`  | ` void ` | `string` | Get the team name ( BLUE or RED ) |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

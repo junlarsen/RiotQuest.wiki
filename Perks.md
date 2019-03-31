@@ -21,9 +21,9 @@ Perks extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `perkStyle` | `double` |  |
-| `perkIds` | `IntList` |  |
-| `perkSubStyle` | `double` |  |
+| `perkStyle` | `double` |  Perk primary style |
+| `perkIds` | `IntList` |  List of selected perks |
+| `perkSubStyle` | `double` |  Perk sub style |
 # Methods
 
 | Method | Parameters | Return Value | Description |

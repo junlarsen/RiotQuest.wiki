@@ -30,6 +30,10 @@ FeaturedGameInfo extends Collection {
 
     public gameQueueConfigId: double
 
+    public FeaturedGameInfo::getStartTime( void ): Carbon|\Carbon\CarbonInterface
+
+    public FeaturedGameInfo::getObserverKey( void ): string
+
 }
 ```
 
@@ -52,6 +56,8 @@ FeaturedGameInfo extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getStartTime`  | ` void ` | `Carbon,\Carbon\CarbonInterface` | Get Carbon instance for start time |
+| `getObserverKey`  | ` void ` | `string` | Get the observer key |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

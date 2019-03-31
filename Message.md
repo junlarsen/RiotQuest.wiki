@@ -29,13 +29,13 @@ Message extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `severity` | `string` |  |
-| `author` | `string` |  |
-| `created_at` | `string` |  |
-| `translations` | `TranslationList` |  |
-| `updated_at` | `string` |  |
-| `content` | `string` |  |
-| `id` | `string` |  |
+| `severity` | `string` |  How severe this incident was |
+| `author` | `string` |  Who created this message |
+| `created_at` | `string` |  When was this message created |
+| `translations` | `TranslationList` |  Translations of message |
+| `updated_at` | `string` |  Last time message was updated |
+| `content` | `string` |  Contents of message |
+| `id` | `string` |  ID of message |
 # Methods
 
 | Method | Parameters | Return Value | Description |

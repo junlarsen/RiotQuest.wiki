@@ -23,10 +23,10 @@ MiniSeries extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `progress` | `string` |  |
-| `losses` | `int` |  |
+| `progress` | `string` |  Progression in series |
+| `losses` | `int` |  Losses in miniseries |
 | `target` | `int` |  |
-| `wins` | `int` |  |
+| `wins` | `int` |  Wins in miniseries |
 # Methods
 
 | Method | Parameters | Return Value | Description |

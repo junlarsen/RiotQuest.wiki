@@ -19,8 +19,8 @@ Rune extends Collection {
 
 | Property | Data Type | Description |
 |----------|-----------|-------------|
-| `runeId` | `int` |  |
-| `rank` | `int` |  |
+| `runeId` | `int` |  Old runes ID |
+| `rank` | `int` |  Rank of rune |
 # Methods
 
 | Method | Parameters | Return Value | Description |
