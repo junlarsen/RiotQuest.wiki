@@ -16,7 +16,6 @@
     - [Working with Collections](Return-Types#working-with-a-collection)
 - [Rate Limiting](Rate-Limiting)
 - [Caching](Caching)
-    - [Symfony Cache Example](Caching#how-to-use-symfonys-cache)
 
 # Collections
 - [BannedChampion](Banned-Champion)

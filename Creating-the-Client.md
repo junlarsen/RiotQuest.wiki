@@ -2,7 +2,7 @@ Before you can request data from the API you'll need to insert your API keys int
 
 The cool thing about the Client is that you only need to initialize it once. This is done at load using the environment loader, or whenever you decide to with the manual loader.
 
-All the methods in the `RiotQuest\Client` class are static and the app itself is a singleton.
+All the methods in the `RiotQuest\Client` class are static and the app itself is managed as a singleton.
 
 # Environment Loading
 
@@ -10,14 +10,11 @@ Environment loading can be a little tricky, but when you've got it set up it's e
 
 If you're new to Environments in PHP, we advise you to look into [this description of them.](https://www.php.net/manual/en/reserved.variables.environment.php)
 
-RiotQuest uses six different Environment keys to keep track of everything the Client needs to boot. Here's an example Environment setup which can also be found in the `.env.example` file.
+RiotQuest uses five different Environment keys to keep track of everything the Client needs to boot. Here's an example Environment setup which can also be found in the `.env.example` file.
 
 ```dotenv
 # Whether to use the Environment Loader
 RIOTQUEST_LOAD_ENV=false
-
-# PSR-16 Cache Provider
-RIOTQUEST_CACHE=\Symfony\Component\Cache\Simple\FilesystemCache
 
 # Tournament Key and its rate limits
 # Note that you do not need to have a tournament key to use the library.
@@ -46,15 +43,11 @@ use Symfony\Component\Dotenv\Dotenv;
 To load the Client manually, you'll use the `RiotQuest\Client::initialize` method. Let's have a look at the function synopsis.
 
 ```php
-public static Client::initialize (CacheInterface $cache, Token ...$keys): void
+public static Client::initialize (Token ...$keys): void
 ```
-
-As we can see, we need to pass a CacheInterface and an arbitrary amount of Tokens to the initializer.
 
 > Note: You can add as many keys as you'd like in the method, but only the latest one will be used.
 > This is to make Tournament Key usage optional and the ability to overwrite keys at runtime.
-
-The CacheInterface we're talking about is an instance of `Psr\SimpleCache\CacheInterface` and the Token is a `RiotQuest\Components\Riot\Client\Token`. You can read more about the CacheInterface [here](https://github.com/php-fig/simple-cache), but for now, let's have a look at the Token class.
 
 ## Tokens
 

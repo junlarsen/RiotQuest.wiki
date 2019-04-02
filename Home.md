@@ -25,7 +25,6 @@ The library uses Composer for class autoloading and dependency management. Here 
 - ext-json
 - ext-curl
 - Composer
-- Object Oriented Programming knowledge
 
 ## Installation
 
