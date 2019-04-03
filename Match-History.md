@@ -18,11 +18,11 @@ MatchHistory extends Collection {
 
     public MatchHistory::getMatch( any $id ): bool
 
-    public MatchHistory::getWhereQueue( any $id ): array
+    public MatchHistory::getWhereQueue( any $id ): MatchHistory
 
-    public MatchHistory::getWhereChampion( any $id ): array
+    public MatchHistory::getWhereChampion( any $id ): MatchHistory
 
-    public MatchHistory::getWhereSeason( any $id ): array
+    public MatchHistory::getWhereSeason( any $id ): MatchHistory
 
 }
 ```
@@ -40,9 +40,9 @@ MatchHistory extends Collection {
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
 | `getMatch`  | `any $id` | `bool` | Checks if given match is in this list |
-| `getWhereQueue`  | `any $id` | `array` | Pulls all matches where Queue is given id |
-| `getWhereChampion`  | `any $id` | `array` | Pulls all matches where Champion is given id |
-| `getWhereSeason`  | `any $id` | `array` | Pulls all matches where Season is given id |
+| `getWhereQueue`  | `any $id` | `MatchHistory` | Pulls all matches where Queue is given id |
+| `getWhereChampion`  | `any $id` | `MatchHistory` | Pulls all matches where Champion is given id |
+| `getWhereSeason`  | `any $id` | `MatchHistory` | Pulls all matches where Season is given id |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

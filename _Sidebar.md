@@ -5,7 +5,6 @@
 
 # The Basics
 - [Creating the Client](Creating-the-Client)
-    - [Tokens (API Keys)](Creating-the-Client#tokens)
 - [Sending the Request](Sending-the-Request)
 - [Handling the Response](Handling-the-Response)
 

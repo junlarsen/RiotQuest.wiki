@@ -1,4 +1,4 @@
-To make working with results a lot simpler RiotQuest returns a `RiotQuest\Components\Framework\Collections\Collection` object or an object which extends it. This object has a lot of helper functions which makes working with data a lot simpler.
+To make working with results a lot simpler every RiotQuest response returns a `RiotQuest\Components\Framework\Collections\Collection` object or an object which extends it. This object has a lot of helper functions which makes working with data a lot simpler.
 
 The class source can be located here: [src/RiotQuest/Framework/Collections/Collection.php](https://github.com/supergrecko/RiotQuest/blob/master/src/RiotQuest/Components/Framework/Collections/Collection.php)
 
@@ -30,6 +30,6 @@ foreach ($collection as $key => $value) {
 ?>
 ```
 
-# Why?
+# Why use Collections?
 
-The reason RiotQuest uses collections over native arrays for data managment is because we can append our own methods to the results. By implementing the mentioned interfaces we can make the object behave almost like an array, and we can add methods to it.
+The reason RiotQuest uses collections over native arrays for data management is because we can append our own methods to the results. By implementing the mentioned interfaces we can make the object behave almost like an array, and we can add methods to it.

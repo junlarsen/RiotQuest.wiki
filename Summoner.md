@@ -26,7 +26,7 @@ Summoner extends Collection {
 
     public Summoner::getRanked( void ): LeaguePositionList
 
-    public Summoner::getMatchlist( void ): MatchHistory
+    public Summoner::getMatchlist( any $filters ): MatchHistory
 
     public Summoner::getMasteryScore( void ): int
 
@@ -56,7 +56,7 @@ Summoner extends Collection {
 |--------|------------|--------------|-------------|
 | `getSummonerIcon`  | ` void ` | `string` | Get the current summoner icon link |
 | `getRanked`  | ` void ` | `LeaguePositionList` | Get the ranked positions for summoner |
-| `getMatchlist`  | ` void ` | `MatchHistory` | Get the matchlist for summoner |
+| `getMatchlist`  | `any $filters` | `MatchHistory` | Get the matchlist for summoner |
 | `getMasteryScore`  | ` void ` | `int` | Get the total mastery score for summoner |
 | `getMasteryList`  | ` void ` | `ChampionMasteryList` | Get all masteries for summoner |
 | `getCurrentGame`  | ` void ` | `CurrentGameInfo` | Get the live game for summoner |

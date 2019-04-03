@@ -8,7 +8,7 @@ Collection extension for [Collection](https://github.com/supergrecko/RiotQuest/w
 ```php
 Collection extends Collection {
 
-    public Collection::__construct( any $stack ): void
+    public Collection::__construct( any $stack, any $region =  ): void
 
     public Collection::setRegion( any $region ): void
 
@@ -17,6 +17,8 @@ Collection extends Collection {
     public Collection::all( void ): array
 
     public Collection::merge( any $stack ): Collection
+
+    public Collection::dd( void ): void
 
     public Collection::json( void ): false|string
 
@@ -31,6 +33,8 @@ Collection extends Collection {
     public Collection::map( Closure $closure ): array
 
     public Collection::count( any $recursive = 0 ): int
+
+    public Collection::jsonSerialize( void ): array|mixed
 
     public Collection::offsetGet( any $offset ): mixed|null
 
@@ -59,11 +63,12 @@ Collection extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `__construct`  | `any $stack` | `void` | Create a new Collection |
+| `__construct`  | `any $stack, any $region = ` | `void` | Create a new Collection |
 | `setRegion`  | `any $region` | `void` | Set request origin region |
 | `put`  | `any $key, any $value` | `$this` | Adds a key and value pair into collection |
 | `all`  | ` void ` | `array` | Gets all the items |
 | `merge`  | `any $stack` | `Collection` | Merges two stacks |
+| `dd`  | ` void ` | `void` | Dumps the stack and dies |
 | `json`  | ` void ` | `false,string` | Json encodes the stack |
 | `exists`  | `any $key` | `bool` | Performs array_key_exists on collection |
 | `each`  | `Closure $closure` | `$this` | Runs a foreach on collection calling Closure each time |
@@ -71,6 +76,7 @@ Collection extends Collection {
 | `keys`  | ` void ` | `array` | Get array keys for collection |
 | `map`  | `Closure $closure` | `array` | Performs an array_map on collection |
 | `count`  | `any $recursive = 0` | `int` | Count of items in array |
+| `jsonSerialize`  | ` void ` | `array,mixed` |  |
 | `offsetGet`  | `any $offset` | `mixed,null` | ArrayAccess implementation |
 | `offsetSet`  | `any $offset, any $value` | `void` | ArrayAccess implementation |
 | `offsetUnset`  | `any $offset` | `void` | ArrayAccess implementation |

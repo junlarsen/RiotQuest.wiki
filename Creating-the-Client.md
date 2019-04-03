@@ -1,74 +1,33 @@
-Before you can request data from the API you'll need to insert your API keys into the app. This can be done in two ways. Manually or using the environment variables.
+Before you can request data from the API you'll need to insert your API keys into the app. This is done using Environment variables.
 
-The cool thing about the Client is that you only need to initialize it once. This is done at load using the environment loader, or whenever you decide to with the manual loader.
+The cool thing about using environment to load the framework is that you'll have to write zero code to initialize the framework and start making requests.
 
-All the methods in the `RiotQuest\Client` class are static and the app itself is managed as a singleton.
+# Setting up the Environment
 
-# Environment Loading
+There process of using environment variables might seem scary at first, but it makes managing your API keys safer and simpler. 
 
-Environment loading can be a little tricky, but when you've got it set up it's extremely powerful.
+Usually the environment is loaded from a file. If you already know how to load variables into the environment you can skip to [the list of required variables](#Varible-List).
 
-If you're new to Environments in PHP, we advise you to look into [this description of them.](https://www.php.net/manual/en/reserved.variables.environment.php)
+# Loading variables from File
 
-RiotQuest uses five different Environment keys to keep track of everything the Client needs to boot. Here's an example Environment setup which can also be found in the `.env.example` file.
+To load variables from file you need to create a `.env` file. This can be put anywhere, but if it's outside of RiotQuest's root you'll have to load the file yourself.
 
-```dotenv
-# Whether to use the Environment Loader
-RIOTQUEST_LOAD_ENV=false
+Loading the file yourself is a really simple process. RiotQuest depends on `symfony/dotenv` to load environment variables. Just take a look at [their tutorial](https://symfony.com/doc/current/components/dotenv.html) for loading variables from a file.
 
-# Tournament Key and its rate limits
-# Note that you do not need to have a tournament key to use the library.
-RIOTQUEST_TOURNAMENT_KEY=
-RIOTQUEST_TOURNAMENT_LIMIT=20:60
+As mentioned, if the file is placed inside the same directory as RiotQuest the framework will automatically find the file and load the variables. The framework directory root is the same one which as the `src/` folder in it as well as a `.env.example` file.
 
-# Standard Key and its rate limits
-RIOTQUEST_STANDARD_KEY=
-RIOTQUEST_STANDARD_LIMIT=20:60
-```
+# Variable List
 
-The simplest way to load these variables from file into the file is to place it in RiotQuest's directory root. (Same location as the `.env.example` file.). RiotQuest automatically picks up files from this directory.
+Here's a table of every environment variable RiotQuest utilizes.
 
-The other option is to load the variables from file yourself. RiotQuest uses [Symfony's DotEnv](https://symfony.com/doc/current/components/dotenv.html) loader to load its environment. To load a `.env` file outside of the RiotQuest directory is a simple process. Here's an example.
+| Variable | Data Type | Description |
+|----------|-----------|-------------|
+| `RIOTQUEST_LOAD_ENV` | `boolean` | Decide whether to load the framework using environment variables or not. |
+| `RIOTQUEST_STANDARD_KEY` | `string` | The raw API key for all standard Riot Games APIs |
+| `RIOTQUEST_TOURNAMENT_KEY` | `string` | The raw API key for tournament APIs. (Not required) |
+| `RIOTQUEST_STANDARD_LIMIT` | `string` | The rate limits on the regular API key, in `requests:interval` format. If you have 20 requests per 60 seconds you'll enter `20:60`. |
+| `RIOTQUEST_TOURNAMENT_LIMIT` | `string` | The rate limits on the tournament API key, in `requests:interval` format. If you have 20 requests per 60 seconds you'll enter `20:60`. (Only required if you use the tournament APIs ) |
 
-```php
-use Symfony\Component\Dotenv\Dotenv;
-
-(new Dotenv())->load('/path/to/file/.env');
-```
-
-## To enable Environment loading you need to set the `RIOTQUEST_LOAD_ENV` variable to `true`.
-
-# Manual Loading
-
-To load the Client manually, you'll use the `RiotQuest\Client::initialize` method. Let's have a look at the function synopsis.
-
-```php
-public static Client::initialize (Token ...$keys): void
-```
-
-> Note: You can add as many keys as you'd like in the method, but only the latest one will be used.
-> This is to make Tournament Key usage optional and the ability to overwrite keys at runtime.
-
-## Tokens
-
-A token describes an API key from the Riot Games API. Let's look at the constructor for the Token class.
-
-```php
-public Token::__construct(string $key, string $type, string $limits): void
-```
-
-Here's a table to simplify the explanation of each parameter.
-
-| Parameter | Type | Default | Explanation |
-|-----------|------|---------|-------------|
-| $key | string | null | The API key, you can get one from [Riot Games](//developer.riotgames.com). They look something like `RGAPI-1234abcd-5678-efgh`.
-| $type | string | null | The type of this API key. Can either be `STANDARD` for a regular API key, or `TOURNAMENT` for a tournament API key.
-| $limits | string | null | The limits for this API key, in a `requests:interval` format. If you have 20 requests every 60 seconds you'll insert `20:60`.
-
-Instead of using the entire namespace and creating a new instance of `Token` you can create a new Token statically using `RiotQuest\Client::token()`. This function takes the exact same parameters as the Token constructor. (It's just an alias to simplify things.)
-
-# Next Steps
-
-Now that you know how to initialize a Client, you'll want to take a look at how you'll send a request using the Client you've just initialized!
+Now that you know how to bootstrap the Client, you'll want to take a look at how you'll send a request using the Client you've just set up!
 
 [Let's go! Moving onto "Sending the Request"](Sending-the-Request)
