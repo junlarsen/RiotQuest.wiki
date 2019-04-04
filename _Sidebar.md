@@ -16,6 +16,7 @@
     - [Working with Collections](Return-Types#working-with-a-collection)
 - [Rate Limiting](Rate-Limiting)
 - [Caching](Caching)
+- [Command Line](Command-Line)
 
 # Collections
 - [BannedChampion](Banned-Champion)
