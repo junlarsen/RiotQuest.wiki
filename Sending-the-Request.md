@@ -15,7 +15,7 @@ $summoner = Client::summoner('na1', 3600)->name('RiotSchmick');
 ?>
 ```
 
-This will pull the summoner data from `RiotSchmick`'s account and put it inside a `SummonerCollection`. You can read more about return types [here](#Return-Types).
+This will pull the summoner data from `RiotSchmick`'s account and put it inside a `SummonerCollection`. You can read more about return types [here](Return-Types).
 
 ## Schema
 
@@ -76,7 +76,7 @@ The Match V4 endpoints are located under the `Client::match` methods.
 | Method | Arguments | Response Type | Description |
 |--------|-----------|---------------|-------------|
 | `Match::id()` | `double $id`: Game ID | [Match](Match) | Get the data for the given match. |
-| `Match::list()`, `string $id`: Encrypted Account ID | [MatchHistory](Match-History) | Get the match list for given account id. |
+| `Match::list()` | `string $id`: Encrypted Account ID | [MatchHistory](Match-History) | Get the match list for given account id. |
 | `Match::timeline()` | `double $id`: Game ID | [MatchTimeline](Match-Timeline) | Get the timeline for given match. |
 
 > RiotQuest does not support Tournament related endpoints at the moment.

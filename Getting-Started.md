@@ -24,6 +24,8 @@ echo $summoner->summonerName;
 echo $summoner->profileIconId;
 ```
 
+The objects also have special methods for almost everything. Make sure to check out the [return types](Return-Types) as well.
+
 # Next steps
 
 Now that you know how to use RiotQuest in the simplest way possible, let's have a deeper look at the different components of the library.

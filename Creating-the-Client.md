@@ -6,7 +6,7 @@ The cool thing about using environment to load the framework is that you'll have
 
 There process of using environment variables might seem scary at first, but it makes managing your API keys safer and simpler. 
 
-Usually the environment is loaded from a file. If you already know how to load variables into the environment you can skip to [the list of required variables](#Varible-List).
+Usually the environment is loaded from a file. If you already know how to load variables into the environment you can skip to [the list of required variables](#Variable-List).
 
 # Loading variables from File
 

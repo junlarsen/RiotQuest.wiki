@@ -9,7 +9,7 @@ Here's a list of some of RiotQuest's features.
 - [Automatic Rate Limiting](Rate-Limiting): The rate limiter component prevents you from passing the rate limits - no blacklists or 429's! And of course it's automatic!
 - [Automatic Caching](Caching): The framework caches every successful request - automatically!
 - [Custom Collections](Return-Types): Every request returns an object which makes data management significantly easier!
-- [Environment](Environment): Load API keys using the environment!
+- [Environment](Creating-the-Client): Load API keys using the environment!
 - [Command Line Interface](Command-Line): Use the API within the command line as well as managing caches!
 - Standardized with PSR-1, PSR-2, PSR-4 & PSR-16
 
