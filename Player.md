@@ -24,6 +24,10 @@ Player extends Collection {
 
     public accountId: string
 
+    public Player::getSummonerIcon( void ): string
+
+    public Player::getSummoner( void ): Summoner
+
 }
 ```
 
@@ -43,6 +47,8 @@ Player extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getSummonerIcon`  | ` void ` | `string` | Get the summoner icon link |
+| `getSummoner`  | ` void ` | `Summoner` | Get the summoner object |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

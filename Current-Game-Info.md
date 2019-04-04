@@ -30,7 +30,9 @@ CurrentGameInfo extends Collection {
 
     public gameQueueConfigId: double
 
-    public CurrentGameInfo::getStartTime( void ): Carbon|\Carbon\CarbonInterface
+    public CurrentGameInfo::getStartTime( void ): Carbon
+
+    public CurrentGameInfo::getRelativeStartTimeMs( void ): int
 
     public CurrentGameInfo::getObserverKey( void ): string
 
@@ -56,7 +58,8 @@ CurrentGameInfo extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `getStartTime`  | ` void ` | `Carbon,\Carbon\CarbonInterface` | Get Carbon instance for start time |
+| `getStartTime`  | ` void ` | `Carbon` | Get Carbon instance for start time |
+| `getRelativeStartTimeMs`  | ` void ` | `int` | Get relative start time |
 | `getObserverKey`  | ` void ` | `string` | Get the observer key |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.

@@ -12,6 +12,8 @@ TeamBans extends Collection {
 
     public championId: int
 
+    public TeamBans::getChampionIcon( void ): string
+
 }
 ```
 
@@ -25,6 +27,7 @@ TeamBans extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getChampionIcon`  | ` void ` | `string` | Get champion icon for banned champion |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

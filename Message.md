@@ -22,6 +22,12 @@ Message extends Collection {
 
     public id: string
 
+    public Message::getTranslation( any $locale ): mixed
+
+    public Message::getCreationDate( void ): Carbon|\Carbon\CarbonInterface
+
+    public Message::getLastUpdateDate( void ): Carbon|\Carbon\CarbonInterface
+
 }
 ```
 
@@ -40,6 +46,9 @@ Message extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getTranslation`  | `any $locale` | `mixed` | Get a translation by locale code |
+| `getCreationDate`  | ` void ` | `Carbon,\Carbon\CarbonInterface` | Get the Carbon interface for creation date |
+| `getLastUpdateDate`  | ` void ` | `Carbon,\Carbon\CarbonInterface` | Get the Carbon interface for last update time |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

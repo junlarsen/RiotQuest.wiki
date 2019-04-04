@@ -11,6 +11,10 @@ Lists work just like regular arrays, but in addition you can append methods to t
 ```php
 StringList extends Collection {
 
+    public StringList::toLowerCase( void ): StringList
+
+    public StringList::toUpperCase( void ): StringList
+
 }
 ```
 
@@ -22,6 +26,8 @@ StringList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `toLowerCase`  | ` void ` | `StringList` | Runs strtolower on each element |
+| `toUpperCase`  | ` void ` | `StringList` | Runs strtoupper on each element |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

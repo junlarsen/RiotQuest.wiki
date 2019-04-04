@@ -88,7 +88,7 @@ The Spectator V4 endpoints are located under the `Client::spectator` methods.
 | Method | Arguments | Response Type | Description |
 |--------|-----------|---------------|-------------|
 | `Spectator::featured()` | None | [FeaturedGameInfoList](Featured-Game-Info-List) | Get the featured games. |
-| `Spectator::live()` | `string $id`: Encrypted Summoner ID | [CurrentGameInfo](Current-Game-Info) | Get the live game of a summoner. |
+| `Spectator::active()` | `string $id`: Encrypted Summoner ID | [CurrentGameInfo](Current-Game-Info) | Get the live game of a summoner. |
 
 ## Summoner V4
 

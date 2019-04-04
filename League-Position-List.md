@@ -17,6 +17,8 @@ LeaguePositionList extends Collection {
 
     public LeaguePositionList::getFlexRift( void ): LeaguePosition
 
+    public LeaguePositionList::getRankedQueues( void ): StringList
+
 }
 ```
 
@@ -31,6 +33,7 @@ LeaguePositionList extends Collection {
 | `getSoloQueue`  | ` void ` | `LeaguePosition` | Get the SoloQ LeaguePosition |
 | `getFlexTreeline`  | ` void ` | `LeaguePosition` | Get the 3v3 LeaguePosition |
 | `getFlexRift`  | ` void ` | `LeaguePosition` | Get the 5v5 LeaguePosition |
+| `getRankedQueues`  | ` void ` | `StringList` | Get the queues this user is ranked in |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

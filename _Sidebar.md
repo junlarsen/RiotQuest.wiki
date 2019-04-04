@@ -9,6 +9,7 @@
 - [Handling the Response](Handling-the-Response)
 
 # Endpoints
+- [Endpoints](Sending-the-Request#api-reference)
 
 # Framework
 - [Return Types](Return-Types)

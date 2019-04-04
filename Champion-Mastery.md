@@ -53,7 +53,7 @@ ChampionMastery extends Collection {
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
 | `getSummoner`  | ` void ` | `Summoner` | Gets the summoner which holds this mastery |
-| `getChampionIcon`  | ` void ` | `string` | Gets the url to champion image |
+| `getChampionIcon`  | ` void ` | `string` | Get champion icon for banned champion |
 | `getLastPlayed`  | ` void ` | `Carbon,\Carbon\CarbonInterface` | Get Carbon instance for last playtime |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.

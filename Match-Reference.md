@@ -26,6 +26,8 @@ MatchReference extends Collection {
 
     public MatchReference::getMatch( void ): mixed
 
+    public MatchReference::getRelativeStartTimeMs( void ): int
+
 }
 ```
 
@@ -46,6 +48,7 @@ MatchReference extends Collection {
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
 | `getMatch`  | ` void ` | `mixed` | Get the current match for this reference |
+| `getRelativeStartTimeMs`  | ` void ` | `int` | Get relative time since this game was ended in ms |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

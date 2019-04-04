@@ -16,7 +16,7 @@ MatchHistory extends Collection {
 
     public endIndex: int
 
-    public MatchHistory::getMatch( any $id ): bool
+    public MatchHistory::getMatch( any $id ): MatchReference
 
     public MatchHistory::getWhereQueue( any $id ): MatchHistory
 
@@ -39,7 +39,7 @@ MatchHistory extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `getMatch`  | `any $id` | `bool` | Checks if given match is in this list |
+| `getMatch`  | `any $id` | `MatchReference` | Checks if given match is in this list |
 | `getWhereQueue`  | `any $id` | `MatchHistory` | Pulls all matches where Queue is given id |
 | `getWhereChampion`  | `any $id` | `MatchHistory` | Pulls all matches where Champion is given id |
 | `getWhereSeason`  | `any $id` | `MatchHistory` | Pulls all matches where Season is given id |

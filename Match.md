@@ -36,6 +36,8 @@ Match extends Collection {
 
     public Match::getTimeline( void ): MatchTimeline
 
+    public Match::getRelativeStartTimeMs( void ): int
+
 }
 ```
 
@@ -61,6 +63,7 @@ Match extends Collection {
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
 | `getTimeline`  | ` void ` | `MatchTimeline` | Gets the timeline for this match |
+| `getRelativeStartTimeMs`  | ` void ` | `int` | Get relative time since this game was ended in ms |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

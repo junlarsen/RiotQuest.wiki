@@ -34,7 +34,9 @@ Summoner extends Collection {
 
     public Summoner::getCurrentGame( void ): CurrentGameInfo
 
-    public Summoner::getExternalCode( void ): string
+    public Summoner::getThirdPartyCode( void ): string
+
+    public Summoner::isUnranked( void ): bool
 
 }
 ```
@@ -60,7 +62,8 @@ Summoner extends Collection {
 | `getMasteryScore`  | ` void ` | `int` | Get the total mastery score for summoner |
 | `getMasteryList`  | ` void ` | `ChampionMasteryList` | Get all masteries for summoner |
 | `getCurrentGame`  | ` void ` | `CurrentGameInfo` | Get the live game for summoner |
-| `getExternalCode`  | ` void ` | `string` | Get the set third-party-code for summoner |
+| `getThirdPartyCode`  | ` void ` | `string` | Get the set third-party-code for summoner |
+| `isUnranked`  | ` void ` | `bool` | Returns whether this user is unranked or not |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 
