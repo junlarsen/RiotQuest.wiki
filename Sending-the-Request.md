@@ -19,11 +19,11 @@ This will pull the summoner data from `RiotSchmick`'s account and put it inside 
 
 ## Schema
 
-Every single endpoint takes two arguments: `region` and `ttl`. `ttl` is optional and defaulted to 3600 seconds. ( 1 Hour )
+Every single endpoint takes two arguments: `region` and `ttl`.                                                                        l
 
 The ttl parameter defines how many seconds the item will reside inside the cache. If we for example tell it to cache an item for an hour, any requests to this same endpoint will pull the data that was grabbed the first time for an hour. After the hour expires, the framework will request fresh data. This is done to save your rate limit.
 
-The region parameter is to define which region you're sending the request to and the ttl parameter is how long the item shall live inside the cache, in seconds.
+The region parameter is to define which region you're sending the request to.
 
 There's region aliases for every region to simplify regions. You can see every definition [here](https://github.com/supergrecko/RiotQuest/blob/master/src/RiotQuest/Components/Framework/Engine/Library.php#L35).
 

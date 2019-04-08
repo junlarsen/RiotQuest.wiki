@@ -1,3 +1,5 @@
+> Notice: The command line is still in active development and is not completely documented.
+
 Before you can request data from the API you'll need to insert your API keys into the app. This is done using Environment variables.
 
 The cool thing about using environment to load the framework is that you'll have to write zero code to initialize the framework and start making requests.
