@@ -1,3 +1,5 @@
+> Notice: The command line is still in active development and is not completely documented.
+
 RiotQuest uses the command line for two things. To manage your cache, and to make requests from the command line.
 
 The binary file can be located in `bin/` in the base directory or in the `vendor/bin` directory via composer.
