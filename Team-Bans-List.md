@@ -11,6 +11,8 @@ Lists work just like regular arrays, but in addition you can append methods to t
 ```php
 TeamBansList extends Collection {
 
+    public TeamBansList::getBannedIds( void ): array
+
 }
 ```
 
@@ -22,6 +24,7 @@ TeamBansList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getBannedIds`  | ` void ` | `array` | Get a list of banned champion ids |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

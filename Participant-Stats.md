@@ -230,6 +230,20 @@ ParticipantStats extends Collection {
 
     public playerScore9: int
 
+    public ParticipantStats::getMultiKills( void ): int
+
+    public ParticipantStats::getGoldUsage( void ): float|int
+
+    public ParticipantStats::getDamageToChampions( void ): array
+
+    public ParticipantStats::getDamageAmounts( void ): array
+
+    public ParticipantStats::getKDAString( void ): string
+
+    public ParticipantStats::getKDAArray( void ): array
+
+    public ParticipantStats::getItemList( void ): array
+
 }
 ```
 
@@ -352,6 +366,13 @@ ParticipantStats extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getMultiKills`  | ` void ` | `int` | Gets amount of multikills a player had |
+| `getGoldUsage`  | ` void ` | `float,int` | Return how much of the earned gold a user spent |
+| `getDamageToChampions`  | ` void ` | `array` | Get the total damage ddealt to champions |
+| `getDamageAmounts`  | ` void ` | `array` | Get the total damage dealt amounts |
+| `getKDAString`  | ` void ` | `string` | Get player KDA as string |
+| `getKDAArray`  | ` void ` | `array` | Get player KDA as an array |
+| `getItemList`  | ` void ` | `array` | Get the items as an array instead of indexing each property |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

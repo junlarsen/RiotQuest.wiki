@@ -32,6 +32,12 @@ LeagueItem extends Collection {
 
     public LeagueItem::getSummoner( void ): Summoner
 
+    public LeagueItem::getWinrate( void ): float|int
+
+    public LeagueItem::getGamesPlayed( void ): int
+
+    public LeagueItem::isInMiniSeries( void ): bool
+
 }
 ```
 
@@ -55,6 +61,9 @@ LeagueItem extends Collection {
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
 | `getSummoner`  | ` void ` | `Summoner` | Get the summoner object for this league item |
+| `getWinrate`  | ` void ` | `float,int` | Get the winrate for this player |
+| `getGamesPlayed`  | ` void ` | `int` | Get amount of games played |
+| `isInMiniSeries`  | ` void ` | `bool` | Determine whether this player is in a promotional series |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

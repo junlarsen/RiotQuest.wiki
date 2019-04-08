@@ -24,6 +24,10 @@ MatchReference extends Collection {
 
     public timestamp: double
 
+    public MatchReference::getChampionIcon( void ): string
+
+    public MatchReference::getChampionName( void ): string
+
     public MatchReference::getMatch( void ): mixed
 
     public MatchReference::getRelativeStartTimeMs( void ): int
@@ -47,6 +51,8 @@ MatchReference extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getChampionIcon`  | ` void ` | `string` | Get champion icon URL |
+| `getChampionName`  | ` void ` | `string` | Get champion name |
 | `getMatch`  | ` void ` | `mixed` | Get the current match for this reference |
 | `getRelativeStartTimeMs`  | ` void ` | `int` | Get relative time since this game was ended in ms |
 

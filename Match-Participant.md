@@ -28,6 +28,12 @@ MatchParticipant extends Collection {
 
     public championId: int
 
+    public MatchParticipant::getTeamName( void ): string
+
+    public MatchParticipant::getChampionIcon( void ): string
+
+    public MatchParticipant::getChampionName( void ): string
+
 }
 ```
 
@@ -49,6 +55,9 @@ MatchParticipant extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getTeamName`  | ` void ` | `string` | Get the BLUE or RED name of team |
+| `getChampionIcon`  | ` void ` | `string` | Get the champion icon URL |
+| `getChampionName`  | ` void ` | `string` | Get the champion name |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

@@ -36,6 +36,8 @@ CurrentGameInfo extends Collection {
 
     public CurrentGameInfo::getObserverKey( void ): string
 
+    public CurrentGameInfo::getBannedChampionIds( void ): array
+
 }
 ```
 
@@ -61,6 +63,7 @@ CurrentGameInfo extends Collection {
 | `getStartTime`  | ` void ` | `Carbon` | Get Carbon instance for start time |
 | `getRelativeStartTimeMs`  | ` void ` | `int` | Get relative start time |
 | `getObserverKey`  | ` void ` | `string` | Get the observer key |
+| `getBannedChampionIds`  | ` void ` | `array` | Get the banned champion |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

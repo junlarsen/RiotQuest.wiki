@@ -11,6 +11,8 @@ Lists work just like regular arrays, but in addition you can append methods to t
 ```php
 GameCustomizationObjectList extends Collection {
 
+    public GameCustomizationObjectList::getCategories( void ): array
+
 }
 ```
 
@@ -22,6 +24,7 @@ GameCustomizationObjectList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getCategories`  | ` void ` | `array` | Get list of categories |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

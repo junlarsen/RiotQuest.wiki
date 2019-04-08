@@ -40,6 +40,8 @@ TeamStats extends Collection {
 
     public dragonKills: int
 
+    public TeamStats::getWinBoolean( void ): bool
+
 }
 ```
 
@@ -67,6 +69,7 @@ TeamStats extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getWinBoolean`  | ` void ` | `bool` | Returns the team win result as a bool |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

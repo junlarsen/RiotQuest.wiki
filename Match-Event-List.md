@@ -11,6 +11,8 @@ Lists work just like regular arrays, but in addition you can append methods to t
 ```php
 MatchEventList extends Collection {
 
+    public MatchEventList::getEventCount( void ): int
+
 }
 ```
 
@@ -22,6 +24,7 @@ MatchEventList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getEventCount`  | ` void ` | `int` | Get amounts of events in stack |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

@@ -11,6 +11,8 @@ Lists work just like regular arrays, but in addition you can append methods to t
 ```php
 MatchReferenceList extends Collection {
 
+    public MatchReferenceList::getTotalGames( void ): int
+
 }
 ```
 
@@ -22,6 +24,7 @@ MatchReferenceList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getTotalGames`  | ` void ` | `int` | Count total games in stack |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

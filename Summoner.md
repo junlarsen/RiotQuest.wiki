@@ -38,6 +38,8 @@ Summoner extends Collection {
 
     public Summoner::isUnranked( void ): bool
 
+    public Summoner::isAboveNewPlayerThreshold( void ): bool
+
 }
 ```
 
@@ -64,6 +66,7 @@ Summoner extends Collection {
 | `getCurrentGame`  | ` void ` | `CurrentGameInfo` | Get the live game for summoner |
 | `getThirdPartyCode`  | ` void ` | `string` | Get the set third-party-code for summoner |
 | `isUnranked`  | ` void ` | `bool` | Returns whether this user is unranked or not |
+| `isAboveNewPlayerThreshold`  | ` void ` | `bool` | Determines whether the player gets to use the low-level or normal rotation |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

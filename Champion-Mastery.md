@@ -30,7 +30,11 @@ ChampionMastery extends Collection {
 
     public ChampionMastery::getChampionIcon( void ): string
 
-    public ChampionMastery::getLastPlayed( void ): Carbon|\Carbon\CarbonInterface
+    public ChampionMastery::getLastPlayed( void ): Carbon|CarbonInterface
+
+    public ChampionMastery::isChestGranted( void ): bool
+
+    public ChampionMastery::getChampionName( void ): string
 
 }
 ```
@@ -54,7 +58,9 @@ ChampionMastery extends Collection {
 |--------|------------|--------------|-------------|
 | `getSummoner`  | ` void ` | `Summoner` | Gets the summoner which holds this mastery |
 | `getChampionIcon`  | ` void ` | `string` | Get champion icon for banned champion |
-| `getLastPlayed`  | ` void ` | `Carbon,\Carbon\CarbonInterface` | Get Carbon instance for last playtime |
+| `getLastPlayed`  | ` void ` | `Carbon,CarbonInterface` | Get Carbon instance for last playtime |
+| `isChestGranted`  | ` void ` | `bool` | Checks whether chest has been granted |
+| `getChampionName`  | ` void ` | `string` | Gets the champion name for this mastery record |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

@@ -11,6 +11,10 @@ Lists work just like regular arrays, but in addition you can append methods to t
 ```php
 CurrentGameParticipantList extends Collection {
 
+    public CurrentGameParticipantList::getSummoners( void ): Collection
+
+    public CurrentGameParticipantList::getWhereName( any $name ): string
+
 }
 ```
 
@@ -22,6 +26,8 @@ CurrentGameParticipantList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getSummoners`  | ` void ` | `Collection` | Get all the summoner objects in this list |
+| `getWhereName`  | `any $name` | `string` | Search for summoner name |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

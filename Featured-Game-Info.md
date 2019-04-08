@@ -30,9 +30,13 @@ FeaturedGameInfo extends Collection {
 
     public gameQueueConfigId: double
 
-    public FeaturedGameInfo::getStartTime( void ): Carbon|\Carbon\CarbonInterface
+    public FeaturedGameInfo::getStartTime( void ): Carbon|CarbonInterface
+
+    public FeaturedGameInfo::getRelativeStartTimeMs( void ): int
 
     public FeaturedGameInfo::getObserverKey( void ): string
+
+    public FeaturedGameInfo::getBannedChampionIds( void ): array
 
 }
 ```
@@ -56,8 +60,10 @@ FeaturedGameInfo extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
-| `getStartTime`  | ` void ` | `Carbon,\Carbon\CarbonInterface` | Get Carbon instance for start time |
+| `getStartTime`  | ` void ` | `Carbon,CarbonInterface` | Get Carbon instance for start time |
+| `getRelativeStartTimeMs`  | ` void ` | `int` | Get relative start time |
 | `getObserverKey`  | ` void ` | `string` | Get the observer key |
+| `getBannedChampionIds`  | ` void ` | `array` | Get the banned champion |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

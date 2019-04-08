@@ -42,11 +42,13 @@ LeaguePosition extends Collection {
 
     public LeaguePosition::getWinrate( void ): float|int
 
-    public LeaguePosition::getLeagueName( void ): string
+    public LeaguePosition::getFormattedName( void ): string
 
     public LeaguePosition::getGamesPlayed( void ): int
 
     public LeaguePosition::getSummoner( void ): Summoner
+
+    public LeaguePosition::isInMiniSeries( void ): bool
 
 }
 ```
@@ -76,9 +78,10 @@ LeaguePosition extends Collection {
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
 | `getWinrate`  | ` void ` | `float,int` | Get the winrate for this player |
-| `getLeagueName`  | ` void ` | `string` | Get the league string (eg. BRONZE I 76 LP) |
+| `getFormattedName`  | ` void ` | `string` | Get the league string (eg. BRONZE I 76 LP) |
 | `getGamesPlayed`  | ` void ` | `int` | Get amount of games played |
 | `getSummoner`  | ` void ` | `Summoner` | Get the summoner object of this player |
+| `isInMiniSeries`  | ` void ` | `bool` | Determine whether this player is in a promotional series |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

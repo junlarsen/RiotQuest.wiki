@@ -11,6 +11,8 @@ Lists work just like regular arrays, but in addition you can append methods to t
 ```php
 LeagueItemList extends Collection {
 
+    public LeagueItemList::getWhereWinrateMoreThan( any $percentage ): LeagueItemList
+
 }
 ```
 
@@ -22,6 +24,7 @@ LeagueItemList extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getWhereWinrateMoreThan`  | `any $percentage` | `LeagueItemList` | Get every user in this league where winrate is over given percentage |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 

@@ -22,6 +22,16 @@ Participant extends Collection {
 
     public teamId: double
 
+    public Participant::getSummoner( void ): Summoner
+
+    public Participant::getProfileIcon( void ): string
+
+    public Participant::getChampionIcon( void ): string
+
+    public Participant::getChampionName( void ): string
+
+    public Participant::getTeamName( void ): string
+
 }
 ```
 
@@ -40,6 +50,11 @@ Participant extends Collection {
 
 | Method | Parameters | Return Value | Description |
 |--------|------------|--------------|-------------|
+| `getSummoner`  | ` void ` | `Summoner` | Get the summoner object of this participant |
+| `getProfileIcon`  | ` void ` | `string` | Get the champion icon for this player |
+| `getChampionIcon`  | ` void ` | `string` | Get the champion icon for this participant |
+| `getChampionName`  | ` void ` | `string` | Get the champion name for this participant |
+| `getTeamName`  | ` void ` | `string` | Get the team name ( BLUE or RED ) |
 
 > This document was generated using Reflection. If you see any errors, please let us know by opening an issue.
 
