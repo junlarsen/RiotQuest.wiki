@@ -7,6 +7,8 @@ require_once __DIR__ . '/vendor/autoload.php';
 
 use RiotQuest\Client;
 
+Client::boot();
+
 $summoner = Client::summoner('euw', 3600)->name('supergrecko');
 ?>
 ```
