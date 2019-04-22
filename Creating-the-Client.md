@@ -28,6 +28,17 @@ Here's a table of every environment variable RiotQuest utilizes.
 | `RIOTQUEST_STANDARD_LIMIT` | `string` | The rate limits on the regular API key, in `requests:interval` format. If you have 20 requests per 60 seconds you'll enter `20:60`. |
 | `RIOTQUEST_TOURNAMENT_LIMIT` | `string` | The rate limits on the tournament API key, in `requests:interval` format. If you have 20 requests per 60 seconds you'll enter `20:60`. (Only required if you use the tournament APIs ) |
 
+# Bootstrapping
+
+After we've set up our environment variables we need to boot the client. This is with a single function which takes care of everything.
+
+Simply run the boot function. 
+```php
+Client::boot();
+```
+
+Your client is now ready to be used.
+
 Now that you know how to bootstrap the Client, you'll want to take a look at how you'll send a request using the Client you've just set up!
 
 [Let's go! Moving onto "Sending the Request"](Sending-the-Request)
