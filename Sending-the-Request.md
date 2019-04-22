@@ -9,6 +9,8 @@ require __DIR__ . '/vendor/autoload.php';
 
 use RiotQuest\Client;
 
+Client::boot();
+
 // GET account data from north-america and cache the response for 3600 seconds
 $summoner = Client::summoner('na1', 3600)->name('RiotSchmick');
 
