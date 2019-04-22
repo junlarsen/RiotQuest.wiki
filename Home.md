@@ -51,6 +51,8 @@ Making a request to `https://na1.api.riotgames.com/lol/summoner/v4/summoners/by-
 ```php
 use RiotQuest\Client;
 
+// Bootstrap client
+Client::boot();
 // get data!
 $summoner = Client::summoner('na')->name('RiotSchmick');
 ```
