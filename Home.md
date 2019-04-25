@@ -10,7 +10,6 @@ Here's a list of some of RiotQuest's features.
 - [Automatic Caching](Caching): The framework caches every successful request - automatically!
 - [Custom Collections](Return-Types): Every request returns an object which makes data management significantly easier!
 - [Environment](Creating-the-Client): Load API keys using the environment!
-- [Command Line Interface](Command-Line): Use the API within the command line as well as managing caches!
 - Standardized with PSR-1, PSR-2, PSR-4 & PSR-16
 
 The entire project is licensed under the MIT License.
